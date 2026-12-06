@@ -1,0 +1,23 @@
+{
+  "unit": "meter",
+  "scale": 1,
+  "pitch": {
+    "length": 105,
+    "width": 68,
+    "glbPath": "/models/stadium/01_pitch.glb"
+  },
+  "player": {
+    "height": 1.75,
+    "eyeHeight": 1.62,
+    "radius": 0.3,
+    "halfHeight": 0.575,
+    "avatarGlbPath": "/models/avatar/visitor_175cm.glb"
+  },
+  "doorwayMinWidth": 1.0,
+  "doorwayDefaultWidth": 1.2,
+  "performanceTargets": {
+    "desktopFps": 60,
+    "mobileFps": 30,
+    "initialLoadMaxMB": 15
+  }
+}

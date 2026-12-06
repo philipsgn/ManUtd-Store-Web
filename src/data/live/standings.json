@@ -1,0 +1,17 @@
+{
+  "updatedAt": "2026-12-06T12:00:00Z",
+  "competition": "Premier League",
+  "season": "Fallback Snapshot",
+  "source": "Static Standings Snapshot (synced by GitHub Actions Cron)",
+  "sourceUrl": "https://www.premierleague.com/tables",
+  "isFallback": true,
+  "verify": true,
+  "table": [
+    { "position": 1, "team": "Liverpool FC", "played": 14, "won": 11, "draw": 2, "lost": 1, "goalDifference": 18, "points": 35 },
+    { "position": 2, "team": "Arsenal FC", "played": 14, "won": 9, "draw": 4, "lost": 1, "goalDifference": 14, "points": 31 },
+    { "position": 3, "team": "Chelsea FC", "played": 14, "won": 8, "draw": 4, "lost": 2, "goalDifference": 12, "points": 28 },
+    { "position": 4, "team": "Manchester City FC", "played": 14, "won": 8, "draw": 2, "lost": 4, "goalDifference": 8, "points": 26 },
+    { "position": 5, "team": "Manchester United FC", "played": 14, "won": 7, "draw": 3, "lost": 4, "goalDifference": 5, "points": 24, "isFocusClub": true },
+    { "position": 6, "team": "Aston Villa FC", "played": 14, "won": 7, "draw": 3, "lost": 4, "goalDifference": 3, "points": 24 }
+  ]
+}

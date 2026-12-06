@@ -1,0 +1,766 @@
+[
+  {
+    "id": "stadium-hub",
+    "nameVi": "Sân cỏ, Khán đài & Ngoại cảnh (Trung tâm)",
+    "nameEn": "Pitch, Stands & Exterior Plaza (Hub)",
+    "descriptionVi": "Mặt sân FIFA 105×68m, 4 khán đài, mái che thép đỏ, Quảng trường Đông và ngoại cảnh nối thông 20 khu vực.",
+    "descriptionEn": "105×68m FIFA pitch, 4 stands, cantilever roof, East Plaza & site context connected directly to all 20 interior zones.",
+    "glbPath": "/models/stadium/01_pitch.glb",
+    "extraGlbPaths": [
+      "/models/stadium/02_north_stand.glb",
+      "/models/stadium/03_south_stand.glb",
+      "/models/stadium/04_west_east_stands.glb",
+      "/models/stadium/05_roof_trusses.glb",
+      "/models/stadium/06_exterior_plaza.glb",
+      "/models/stadium/00_site_context.glb"
+    ],
+    "boundsMeters": [265, 45, 210],
+    "spawnPoint": [0, 0.9, 10],
+    "estimatedMB": 1.23,
+    "lazy": false,
+    "worldOffset": [0, 0, 0],
+    "floorLevel": 0.0,
+    "worldBounds": {
+      "min": [-130, -0.6, -105],
+      "max": [135, 45.0, 105]
+    },
+    "streamRadiusMeters": 500,
+    "connectedRoomIds": [
+      "players-tunnel",
+      "megastore",
+      "munich-memorial",
+      "stretford-stairs",
+      "north-concourse",
+      "museum-lobby"
+    ],
+    "isCoreTourStop": true,
+    "doorways": [
+      {
+        "id": "door-to-tunnel",
+        "targetRoomId": "players-tunnel",
+        "labelVi": "Xuống Đường hầm Cầu thủ",
+        "labelEn": "Descend Players' Tunnel",
+        "position": [-55.2, 0, 34.0],
+        "rotationY": 0,
+        "width": 2.4,
+        "height": 2.6
+      },
+      {
+        "id": "door-to-megastore",
+        "targetRoomId": "megastore",
+        "labelVi": "Lối vào Khu Trưng bày Áo đấu Lịch sử",
+        "labelEn": "East Kit Archive Entrance",
+        "position": [68.0, 0, 0],
+        "rotationY": 1.5708,
+        "width": 2.8,
+        "height": 2.8
+      },
+      {
+        "id": "door-to-munich",
+        "targetRoomId": "munich-memorial",
+        "labelVi": "Lối vào Khu Tưởng niệm Munich",
+        "labelEn": "Munich Memorial Entrance",
+        "position": [71.0, 0, 28.0],
+        "rotationY": 1.5708,
+        "width": 2.4,
+        "height": 2.6
+      },
+      {
+        "id": "door-to-museum",
+        "targetRoomId": "museum-lobby",
+        "labelVi": "Vào Sảnh Bảo tàng Bắc",
+        "labelEn": "North Museum Atrium",
+        "position": [0, 0, -85.0],
+        "rotationY": 0,
+        "width": 3.0,
+        "height": 2.8
+      }
+    ]
+  },
+  {
+    "id": "players-tunnel",
+    "nameVi": "Đường hầm Cầu thủ & Flash Interview",
+    "nameEn": "Players' Tunnel & Flash Interview",
+    "descriptionVi": "Đường hầm dốc nối sân cỏ với khu phòng thay đồ, đi qua hốc phỏng vấn nhanh Flash Interview.",
+    "descriptionEn": "Sloped players' tunnel linking pitchside to locker suites past the Flash Interview alcove.",
+    "glbPath": "/models/stadium/07_players_tunnel.glb",
+    "extraGlbPaths": [],
+    "boundsMeters": [4.5, 3.2, 25.0],
+    "spawnPoint": [-55.2, 0.9, 44.0],
+    "estimatedMB": 0.03,
+    "lazy": true,
+    "worldOffset": [0, 0, 0],
+    "floorLevel": -1.5,
+    "worldBounds": {
+      "min": [-57.5, -1.6, 34.5],
+      "max": [-53.0, 2.7, 59.5]
+    },
+    "streamRadiusMeters": 60,
+    "connectedRoomIds": ["stadium-hub", "away-dressing", "dressing-room"],
+    "isCoreTourStop": false,
+    "integratedInStadiumShell": true,
+    "doorways": [
+      {
+        "id": "tunnel-to-pitch",
+        "targetRoomId": "stadium-hub",
+        "labelVi": "Ra Mặt sân Cỏ",
+        "labelEn": "Out to Pitchside",
+        "position": [-55.2, 0, 34.5],
+        "rotationY": 0,
+        "width": 2.4,
+        "height": 2.6
+      }
+    ]
+  },
+  {
+    "id": "away-dressing",
+    "nameVi": "Phòng Thay đồ Đội khách & Y tế",
+    "nameEn": "Away Dressing Room & Medical Suite",
+    "descriptionVi": "Phòng thay đồ đội khách 20 hộc tủ và khu sơ cứu/khám y tế tầng hầm Nam.",
+    "descriptionEn": "20-locker away dressing room and adjoining pitchside medical examination bays.",
+    "glbPath": "/models/stadium/07_away_dressing_medical.glb",
+    "extraGlbPaths": [],
+    "boundsMeters": [16, 3.6, 10],
+    "spawnPoint": [-65.0, -0.6, 48.0],
+    "estimatedMB": 0.03,
+    "lazy": true,
+    "worldOffset": [0, 0, 0],
+    "floorLevel": -1.5,
+    "worldBounds": {
+      "min": [-73.5, -1.6, 43.0],
+      "max": [-57.5, 2.1, 53.0]
+    },
+    "streamRadiusMeters": 54,
+    "connectedRoomIds": ["players-tunnel"],
+    "isCoreTourStop": false,
+    "integratedInStadiumShell": true,
+    "doorways": [
+      {
+        "id": "away-exit",
+        "targetRoomId": "players-tunnel",
+        "labelVi": "Ra Đường hầm Cầu thủ",
+        "labelEn": "To Players' Tunnel",
+        "position": [-57.5, -1.5, 48.0],
+        "rotationY": 1.5708,
+        "width": 2.2,
+        "height": 2.5
+      }
+    ]
+  },
+  {
+    "id": "dressing-room",
+    "nameVi": "Phòng Thay đồ Đội nhà",
+    "nameEn": "Home Dressing Room",
+    "descriptionVi": "Phòng thay đồ đội nhà với 24 hộc tủ, đảo chiến thuật và màn hình phân tích trận đấu.",
+    "descriptionEn": "24-bay home locker room with central stone island, tactical table and match screen.",
+    "glbPath": "/models/dressing/dressing_room_shell.glb",
+    "extraGlbPaths": [],
+    "boundsMeters": [16, 3.6, 12],
+    "spawnPoint": [-45.0, -0.6, 48.0],
+    "estimatedMB": 0.05,
+    "lazy": true,
+    "worldOffset": [0, 0, 0],
+    "floorLevel": -1.5,
+    "worldBounds": {
+      "min": [-53.0, -1.6, 42.0],
+      "max": [-37.0, 2.1, 54.0]
+    },
+    "streamRadiusMeters": 56,
+    "connectedRoomIds": ["players-tunnel", "officials-doping", "warmup-hydro"],
+    "isCoreTourStop": true,
+    "integratedInStadiumShell": true,
+    "doorways": [
+      {
+        "id": "dressing-exit",
+        "targetRoomId": "players-tunnel",
+        "labelVi": "Ra Đường hầm Cầu thủ",
+        "labelEn": "To Players' Tunnel",
+        "position": [-53.0, -1.5, 48.0],
+        "rotationY": 1.5708,
+        "width": 2.2,
+        "height": 2.5
+      }
+    ]
+  },
+  {
+    "id": "officials-doping",
+    "nameVi": "Phòng Trọng tài & Kiểm tra Doping",
+    "nameEn": "Match Officials & Doping Control Suite",
+    "descriptionVi": "Khu chuẩn bị tổ trọng tài, phòng chờ kiểm tra doping và phòng lấy mẫu chuyên dụng.",
+    "descriptionEn": "Match officials locker bay and UEFA/FA doping control waiting lounge.",
+    "glbPath": "/models/stadium/07_officials_doping_suite.glb",
+    "extraGlbPaths": [],
+    "boundsMeters": [18, 3.6, 12],
+    "spawnPoint": [-44.0, -0.6, 60.0],
+    "estimatedMB": 0.03,
+    "lazy": true,
+    "worldOffset": [0, 0, 0],
+    "floorLevel": -1.5,
+    "worldBounds": {
+      "min": [-52.8, -1.6, 54.2],
+      "max": [-34.8, 2.1, 66.2]
+    },
+    "streamRadiusMeters": 54,
+    "connectedRoomIds": ["dressing-room"],
+    "isCoreTourStop": false,
+    "doorways": [
+      {
+        "id": "officials-exit",
+        "targetRoomId": "dressing-room",
+        "labelVi": "Về Phòng Thay đồ Đội nhà",
+        "labelEn": "To Home Dressing Room",
+        "position": [-45.0, -1.5, 54.2],
+        "rotationY": 0,
+        "width": 2.0,
+        "height": 2.4
+      }
+    ]
+  },
+  {
+    "id": "warmup-hydro",
+    "nameVi": "Phòng Khởi động & Thủy trị liệu",
+    "nameEn": "Warm-up Sprint & Hydrotherapy Suite",
+    "descriptionVi": "Đường chạy cỏ nhân tạo trong nhà, 3 giàn tạ tập luyện và bể ngâm hồi phục thể lực.",
+    "descriptionEn": "Indoor sprint turf, strength racks and recovery ice-bath hydrotherapy pools.",
+    "glbPath": "/models/stadium/07_warmup_hydro.glb",
+    "extraGlbPaths": [],
+    "boundsMeters": [18, 4.0, 12],
+    "spawnPoint": [-28.0, -0.6, 48.0],
+    "estimatedMB": 0.05,
+    "lazy": true,
+    "worldOffset": [0, 0, 0],
+    "floorLevel": -1.5,
+    "worldBounds": {
+      "min": [-36.8, -1.6, 42.0],
+      "max": [-18.8, 2.5, 54.0]
+    },
+    "streamRadiusMeters": 55,
+    "connectedRoomIds": ["dressing-room", "press-room"],
+    "isCoreTourStop": false,
+    "integratedInStadiumShell": true,
+    "doorways": [
+      {
+        "id": "warmup-exit",
+        "targetRoomId": "dressing-room",
+        "labelVi": "Sang Phòng Thay đồ",
+        "labelEn": "To Dressing Room",
+        "position": [-36.8, -1.5, 48.0],
+        "rotationY": 1.5708,
+        "width": 2.2,
+        "height": 2.5
+      }
+    ]
+  },
+  {
+    "id": "press-room",
+    "nameVi": "Phòng Họp báo",
+    "nameEn": "Press Conference Room",
+    "descriptionVi": "Bục phát biểu HLV, phông nền họp báo 60 ghế phóng viên và lối thang lên TV Studio.",
+    "descriptionEn": "Manager press podium, 60-seat media auditorium and stairwell ascending to TV Studio.",
+    "glbPath": "/models/press/press_room_shell.glb",
+    "extraGlbPaths": [],
+    "boundsMeters": [16, 3.8, 12],
+    "spawnPoint": [-10.6, -0.6, 48.0],
+    "estimatedMB": 0.04,
+    "lazy": true,
+    "worldOffset": [0, 0, 0],
+    "floorLevel": -1.5,
+    "worldBounds": {
+      "min": [-18.6, -1.6, 43.0],
+      "max": [-2.6, 2.6, 55.0]
+    },
+    "streamRadiusMeters": 55,
+    "connectedRoomIds": ["warmup-hydro", "ob-van-bay", "tv-studio"],
+    "isCoreTourStop": true,
+    "integratedInStadiumShell": true,
+    "doorways": [
+      {
+        "id": "press-exit",
+        "targetRoomId": "warmup-hydro",
+        "labelVi": "Sang Phòng Khởi động",
+        "labelEn": "To Warm-up Suite",
+        "position": [-18.6, -1.5, 48.0],
+        "rotationY": 1.5708,
+        "width": 2.2,
+        "height": 2.5
+      }
+    ]
+  },
+  {
+    "id": "ob-van-bay",
+    "nameVi": "Khoang Xe Truyền hình Ngầm (OB Van)",
+    "nameEn": "Underground OB Van Loading Bay",
+    "descriptionVi": "Bến đỗ 3 xe truyền hình phát sóng trực tiếp với trần waffle bê tông và 3 cửa cuốn.",
+    "descriptionEn": "Broadcast loading dock housing 3 live Outside Broadcast trucks beneath the South Stand.",
+    "glbPath": "/models/stadium/07_ob_van_loading_bay.glb",
+    "extraGlbPaths": [],
+    "boundsMeters": [32, 5.5, 18],
+    "spawnPoint": [14.0, -1.1, 50.0],
+    "estimatedMB": 0.03,
+    "lazy": true,
+    "worldOffset": [0, 0, 0],
+    "floorLevel": -2.0,
+    "worldBounds": {
+      "min": [-2.0, -2.1, 45.0],
+      "max": [30.0, 3.5, 63.0]
+    },
+    "streamRadiusMeters": 60,
+    "connectedRoomIds": ["press-room", "pitch-pump-room"],
+    "isCoreTourStop": false,
+    "doorways": [
+      {
+        "id": "obvan-exit",
+        "targetRoomId": "press-room",
+        "labelVi": "Về Phòng Họp báo",
+        "labelEn": "To Press Room",
+        "position": [-2.0, -2.0, 50.0],
+        "rotationY": 1.5708,
+        "width": 2.6,
+        "height": 2.8
+      }
+    ]
+  },
+  {
+    "id": "pitch-pump-room",
+    "nameVi": "Phòng Bơm Tưới & Sưởi Mặt cỏ",
+    "nameEn": "Pitch Irrigation & Undersoil Pump Room",
+    "descriptionVi": "Hệ thống 3 bồn chứa inox, 3 máy bơm ly tâm và cụm ống góp điều khiển mặt sân.",
+    "descriptionEn": "Technical vault with 3 stainless water tanks, centrifugal pumps and manifold valves.",
+    "glbPath": "/models/stadium/07_pitch_pump_room.glb",
+    "extraGlbPaths": [],
+    "boundsMeters": [14, 4.0, 10],
+    "spawnPoint": [37.5, -1.6, 50.0],
+    "estimatedMB": 0.03,
+    "lazy": true,
+    "worldOffset": [0, 0, 0],
+    "floorLevel": -2.5,
+    "worldBounds": {
+      "min": [30.5, -2.6, 45.0],
+      "max": [44.5, 1.5, 55.0]
+    },
+    "streamRadiusMeters": 54,
+    "connectedRoomIds": ["ob-van-bay", "basement-substation"],
+    "isCoreTourStop": false,
+    "doorways": [
+      {
+        "id": "pump-exit",
+        "targetRoomId": "ob-van-bay",
+        "labelVi": "Sang Khoang Xe OB Van",
+        "labelEn": "To OB Van Bay",
+        "position": [30.5, -2.5, 50.0],
+        "rotationY": 1.5708,
+        "width": 2.2,
+        "height": 2.5
+      }
+    ]
+  },
+  {
+    "id": "basement-substation",
+    "nameVi": "Trạm Biến áp & Máy phát Dự phòng",
+    "nameEn": "Basement Substation & Generators",
+    "descriptionVi": "Trạm điện cao thế ngầm với 2 biến áp và 2 tổ máy phát V16, có cầu thang lên Khu Munich.",
+    "descriptionEn": "Sub-level high-voltage switchroom and V16 diesel backup generators with stairs up to East/Munich.",
+    "glbPath": "/models/stadium/07_basement_substation.glb",
+    "extraGlbPaths": [],
+    "boundsMeters": [20, 4.5, 14],
+    "spawnPoint": [53.5, -1.6, 52.0],
+    "estimatedMB": 0.03,
+    "lazy": true,
+    "worldOffset": [0, 0, 0],
+    "floorLevel": -2.5,
+    "worldBounds": {
+      "min": [45.0, -2.6, 47.0],
+      "max": [65.0, 2.0, 61.0]
+    },
+    "streamRadiusMeters": 56,
+    "connectedRoomIds": ["pitch-pump-room", "munich-memorial"],
+    "isCoreTourStop": false,
+    "doorways": [
+      {
+        "id": "substation-exit",
+        "targetRoomId": "munich-memorial",
+        "labelVi": "Leo thang lên Khu Munich (0.0m)",
+        "labelEn": "Climb Stairs to Munich Memorial (0.0m)",
+        "position": [65.0, -2.5, 51.0],
+        "rotationY": 1.5708,
+        "width": 2.4,
+        "height": 2.6
+      }
+    ]
+  },
+  {
+    "id": "tv-studio",
+    "nameVi": "Trường quay Truyền hình (+12.0m)",
+    "nameEn": "South Stand TV Broadcast Studio (+12.0m)",
+    "descriptionVi": "Studio kính toàn cảnh ở độ cao +12m nhìn trọn xuống thảm cỏ Old Trafford.",
+    "descriptionEn": "Panoramic +12m elevation glass television studio overlooking the Old Trafford pitch.",
+    "glbPath": "/models/stadium/07_tv_studio.glb",
+    "extraGlbPaths": [],
+    "boundsMeters": [12, 4.2, 8],
+    "spawnPoint": [0.0, 12.9, 50.0],
+    "estimatedMB": 0.02,
+    "lazy": true,
+    "worldOffset": [0, 0, 0],
+    "floorLevel": 12.0,
+    "worldBounds": {
+      "min": [-6.0, 11.9, 46.0],
+      "max": [6.0, 16.2, 54.0]
+    },
+    "streamRadiusMeters": 55,
+    "connectedRoomIds": ["press-room"],
+    "isCoreTourStop": false,
+    "doorways": [
+      {
+        "id": "tv-exit",
+        "targetRoomId": "press-room",
+        "labelVi": "Xuống thang về Phòng Họp báo",
+        "labelEn": "Stairs down to Press Room",
+        "position": [4.0, 12.0, 54.0],
+        "rotationY": 0,
+        "width": 2.2,
+        "height": 2.5
+      }
+    ]
+  },
+  {
+    "id": "megastore",
+    "nameVi": "Phòng Trưng bày Áo đấu Lịch sử",
+    "nameEn": "Historical Kit Archive",
+    "descriptionVi": "Không gian lưu trữ áo đấu biểu tượng qua các mùa giải tại Khán đài Đông (phi thương mại — không bán hàng).",
+    "descriptionEn": "East Stand non-commercial heritage gallery showcasing iconic season shirts and designs.",
+    "glbPath": "/models/megastore/megastore_shell.glb",
+    "extraGlbPaths": [],
+    "boundsMeters": [20, 4.2, 16],
+    "spawnPoint": [78.0, 0.9, 0.0],
+    "estimatedMB": 0.03,
+    "lazy": true,
+    "worldOffset": [0, 0, 0],
+    "floorLevel": 0.0,
+    "worldBounds": {
+      "min": [68.0, -0.1, -8.0],
+      "max": [88.0, 4.2, 8.0]
+    },
+    "streamRadiusMeters": 58,
+    "connectedRoomIds": ["stadium-hub", "munich-memorial"],
+    "isCoreTourStop": true,
+    "doorways": [
+      {
+        "id": "megastore-exit",
+        "targetRoomId": "stadium-hub",
+        "labelVi": "Ra Mặt sân / Quảng trường Đông",
+        "labelEn": "Out to Pitch / East Plaza",
+        "position": [87.5, 0, 0],
+        "rotationY": 1.5708,
+        "width": 2.8,
+        "height": 2.8
+      }
+    ]
+  },
+  {
+    "id": "munich-memorial",
+    "nameVi": "Khu Tưởng niệm Munich 1958",
+    "nameEn": "Munich Memorial",
+    "descriptionVi": "Không gian trang nghiêm tưởng nhớ thảm họa hàng không Munich 06/02/1958 kề Quảng trường Đông.",
+    "descriptionEn": "Contemplative memorial space honouring those lost on 6 February 1958 beside East Plaza.",
+    "glbPath": "/models/munich/munich_memorial_shell.glb",
+    "extraGlbPaths": [],
+    "boundsMeters": [14, 4.0, 12],
+    "spawnPoint": [78.0, 0.9, 28.0],
+    "estimatedMB": 0.03,
+    "lazy": true,
+    "worldOffset": [78, 0, 28],
+    "floorLevel": 0.0,
+    "worldBounds": {
+      "min": [71.0, -0.1, 22.0],
+      "max": [85.0, 4.0, 34.0]
+    },
+    "streamRadiusMeters": 55,
+    "connectedRoomIds": ["stadium-hub", "megastore", "basement-substation"],
+    "isCoreTourStop": true,
+    "doorways": [
+      {
+        "id": "munich-exit",
+        "targetRoomId": "stadium-hub",
+        "labelVi": "Ra Quảng trường Đông / Sân",
+        "labelEn": "Out to East Plaza / Pitch",
+        "position": [78.0, 0, 22.2],
+        "rotationY": 0,
+        "width": 2.4,
+        "height": 2.6
+      }
+    ]
+  },
+  {
+    "id": "museum-lobby",
+    "nameVi": "Sảnh Đón Bảo tàng Bắc (0.0m)",
+    "nameEn": "North Museum Lobby Atrium (0.0m)",
+    "descriptionVi": "Sảnh vách kính 2 tầng phía Bắc với quầy vé, 8 cổng turnstile và cầu thang dẫn lên Bảo tàng.",
+    "descriptionEn": "Double-height North glass atrium with ticket desk, 8 turnstiles and stairs to Museum.",
+    "glbPath": "/models/stadium/07_museum_lobby_atrium.glb",
+    "extraGlbPaths": [],
+    "boundsMeters": [24, 8.0, 14],
+    "spawnPoint": [0.0, 0.9, -78.0],
+    "estimatedMB": 0.03,
+    "lazy": true,
+    "worldOffset": [0, 0, 0],
+    "floorLevel": 0.0,
+    "worldBounds": {
+      "min": [-12.0, -0.1, -85.0],
+      "max": [12.0, 8.0, -71.0]
+    },
+    "streamRadiusMeters": 60,
+    "connectedRoomIds": ["stadium-hub", "north-concourse", "trophy-room"],
+    "isCoreTourStop": false,
+    "doorways": [
+      {
+        "id": "lobby-to-trophy",
+        "targetRoomId": "trophy-room",
+        "labelVi": "Leo thang lên Phòng Cúp (+8.0m)",
+        "labelEn": "Climb Stairs to Trophy Room (+8.0m)",
+        "position": [0.0, 0, -81.0],
+        "rotationY": 1.5708,
+        "width": 2.8,
+        "height": 2.8
+      }
+    ]
+  },
+  {
+    "id": "trophy-room",
+    "nameVi": "Phòng Cúp Truyền thống (+8.0m)",
+    "nameEn": "Trophy Room Rotunda (+8.0m)",
+    "descriptionVi": "Không gian vòm oculus tầng +8m trưng bày danh hiệu lớn, nối cầu kính sang Phòng Lịch sử.",
+    "descriptionEn": "Level +8m oculus rotunda displaying major club trophies, linked by skybridge to History Gallery.",
+    "glbPath": "/models/trophy/trophy_room_shell.glb",
+    "extraGlbPaths": [],
+    "boundsMeters": [18, 4.5, 14],
+    "spawnPoint": [0.0, 8.9, -63.5],
+    "estimatedMB": 0.04,
+    "lazy": true,
+    "worldOffset": [0, 0, 0],
+    "floorLevel": 8.0,
+    "worldBounds": {
+      "min": [-9.0, 7.9, -70.5],
+      "max": [9.0, 12.5, -56.5]
+    },
+    "streamRadiusMeters": 56,
+    "connectedRoomIds": ["museum-lobby", "history-gallery", "family-lounge"],
+    "isCoreTourStop": true,
+    "doorways": [
+      {
+        "id": "trophy-exit",
+        "targetRoomId": "history-gallery",
+        "labelVi": "Qua Cầu kính sang Phòng Lịch sử",
+        "labelEn": "Skybridge to History Gallery",
+        "position": [8.5, 8.0, -68.0],
+        "rotationY": 1.5708,
+        "width": 2.6,
+        "height": 2.8
+      }
+    ]
+  },
+  {
+    "id": "history-gallery",
+    "nameVi": "Phòng Lịch sử CLB & Red Café (+8.0m)",
+    "nameEn": "Interactive History Gallery & Red Café (+8.0m)",
+    "descriptionVi": "Dòng thời gian lịch sử từ 1878 nối tiếp qua khu thư giãn Red Café ở tầng +8m.",
+    "descriptionEn": "Level +8m chronological club timeline gallery flowing directly into Red Café booths.",
+    "glbPath": "/models/history/history_gallery_shell.glb",
+    "extraGlbPaths": [],
+    "boundsMeters": [24, 4.2, 12],
+    "spawnPoint": [19.0, 8.9, -78.0],
+    "estimatedMB": 0.04,
+    "lazy": true,
+    "worldOffset": [0, 0, 0],
+    "floorLevel": 8.0,
+    "worldBounds": {
+      "min": [12.5, 7.9, -84.0],
+      "max": [36.5, 12.2, -72.0]
+    },
+    "streamRadiusMeters": 60,
+    "connectedRoomIds": ["trophy-room"],
+    "isCoreTourStop": true,
+    "doorways": [
+      {
+        "id": "history-exit",
+        "targetRoomId": "trophy-room",
+        "labelVi": "Về Phòng Cúp (+8.0m)",
+        "labelEn": "To Trophy Room (+8.0m)",
+        "position": [13.0, 8.0, -74.0],
+        "rotationY": 1.5708,
+        "width": 2.6,
+        "height": 2.8
+      }
+    ]
+  },
+  {
+    "id": "north-concourse",
+    "nameVi": "Hành lang Concourse & Vomitory Bắc (+3.2m)",
+    "nameEn": "North Stand Concourse (+3.2m)",
+    "descriptionVi": "Hành lang khán giả dọc theo Khán đài Sir Alex Ferguson ở tầng +3.2m, nối cầu thang Stretford & mặt sân.",
+    "descriptionEn": "110m concourse corridor behind Sir Alex Ferguson Stand linking pitch vomitories and Stretford stairs.",
+    "glbPath": "/models/stadium/07_concourse.glb",
+    "extraGlbPaths": [],
+    "boundsMeters": [110, 3.8, 4.2],
+    "spawnPoint": [0.0, 4.1, -46.0],
+    "estimatedMB": 0.04,
+    "lazy": true,
+    "worldOffset": [0, 0, 0],
+    "floorLevel": 3.2,
+    "worldBounds": {
+      "min": [-55.0, 3.1, -48.2],
+      "max": [55.0, 7.0, -44.0]
+    },
+    "streamRadiusMeters": 85,
+    "connectedRoomIds": ["stadium-hub", "stretford-stairs", "museum-lobby"],
+    "isCoreTourStop": false,
+    "integratedInStadiumShell": true,
+    "doorways": [
+      {
+        "id": "concourse-exit",
+        "targetRoomId": "museum-lobby",
+        "labelVi": "Xuống Sảnh Bảo tàng (0.0m)",
+        "labelEn": "Down to Museum Lobby (0.0m)",
+        "position": [0.0, 3.2, -48.0],
+        "rotationY": 0,
+        "width": 3.0,
+        "height": 2.6
+      }
+    ]
+  },
+  {
+    "id": "stretford-stairs",
+    "nameVi": "Cụm Cầu thang Stretford End & Tượng Denis Law",
+    "nameEn": "Stretford End Concrete Stairs & Denis Law",
+    "descriptionVi": "Hệ cầu thang bộ bê tông, đường dốc Block 205, khu hỗ trợ xe lăn và Tượng đồng Denis Law.",
+    "descriptionEn": "West Stand multi-level concrete stairwell, Block 205 ramp, Ability Suite and Denis Law statue.",
+    "glbPath": "/models/stadium/07_concrete_stairs_circulation.glb",
+    "extraGlbPaths": [],
+    "boundsMeters": [30, 18.0, 16],
+    "spawnPoint": [-78.0, 0.9, 0.0],
+    "estimatedMB": 0.04,
+    "lazy": true,
+    "worldOffset": [0, 0, 0],
+    "floorLevel": 0.0,
+    "worldBounds": {
+      "min": [-93.0, -0.1, -8.0],
+      "max": [-63.0, 18.0, 8.0]
+    },
+    "streamRadiusMeters": 65,
+    "connectedRoomIds": ["stadium-hub", "north-concourse"],
+    "isCoreTourStop": false,
+    "doorways": [
+      {
+        "id": "stretford-exit",
+        "targetRoomId": "north-concourse",
+        "labelVi": "Lên Cầu nối Concourse (+3.2m)",
+        "labelEn": "Up to North Concourse (+3.2m)",
+        "position": [-65.0, 3.2, -7.5],
+        "rotationY": 0,
+        "width": 2.6,
+        "height": 2.6
+      }
+    ]
+  },
+  {
+    "id": "family-lounge",
+    "nameVi": "Family Lounge & Đại sảnh Manchester Suite (+14.0m)",
+    "nameEn": "Family Lounge & The Manchester Suite (+14.0m)",
+    "descriptionVi": "Không gian tiếp đón gia đình cầu thủ và đại sảnh tiệc trần coffer LED ở tầng +14m.",
+    "descriptionEn": "Level +14m players' family lounge and grand Manchester Suite banquet hall.",
+    "glbPath": "/models/stadium/07_family_lounge_events.glb",
+    "extraGlbPaths": [],
+    "boundsMeters": [32, 4.8, 18],
+    "spawnPoint": [-28.0, 14.9, -64.0],
+    "estimatedMB": 0.06,
+    "lazy": true,
+    "worldOffset": [0, 0, 0],
+    "floorLevel": 14.0,
+    "worldBounds": {
+      "min": [-44.0, 13.9, -74.0],
+      "max": [-12.0, 18.8, -56.0]
+    },
+    "streamRadiusMeters": 60,
+    "connectedRoomIds": ["trophy-room", "vip-kitchen", "vip-suites"],
+    "isCoreTourStop": false,
+    "doorways": [
+      {
+        "id": "family-to-vip",
+        "targetRoomId": "vip-suites",
+        "labelVi": "Lên Khoang VIP & Control Box (+18.0m)",
+        "labelEn": "Climb to VIP Suites (+18.0m)",
+        "position": [-12.5, 14.0, -57.5],
+        "rotationY": 1.5708,
+        "width": 2.4,
+        "height": 2.6
+      }
+    ]
+  },
+  {
+    "id": "vip-kitchen",
+    "nameVi": "Bếp Trung tâm VIP (+14.0m)",
+    "nameEn": "VIP Hospitality Central Kitchen (+14.0m)",
+    "descriptionVi": "Khu bếp inox 4 đảo nấu, chụp hút khói công nghiệp phục vụ các sảnh VIP tầng +14m.",
+    "descriptionEn": "Level +14m stainless central banquet kitchen serving Hospitality & Manchester Suite.",
+    "glbPath": "/models/stadium/07_vip_catering_kitchen.glb",
+    "extraGlbPaths": [],
+    "boundsMeters": [18, 3.8, 12],
+    "spawnPoint": [25.0, 14.9, -65.0],
+    "estimatedMB": 0.02,
+    "lazy": true,
+    "worldOffset": [0, 0, 0],
+    "floorLevel": 14.0,
+    "worldBounds": {
+      "min": [16.0, 13.9, -71.0],
+      "max": [34.0, 17.8, -59.0]
+    },
+    "streamRadiusMeters": 54,
+    "connectedRoomIds": ["family-lounge"],
+    "isCoreTourStop": false,
+    "doorways": [
+      {
+        "id": "kitchen-exit",
+        "targetRoomId": "family-lounge",
+        "labelVi": "Về Manchester Suite (+14.0m)",
+        "labelEn": "To Manchester Suite (+14.0m)",
+        "position": [16.5, 14.0, -65.0],
+        "rotationY": 1.5708,
+        "width": 2.4,
+        "height": 2.6
+      }
+    ]
+  },
+  {
+    "id": "vip-suites",
+    "nameVi": "Khoang VIP & Phòng Điều hành Trận đấu (+18.0m)",
+    "nameEn": "Executive VIP Suites & Match Control Box (+18.0m)",
+    "descriptionVi": "Tầng cao nhất +18m gồm ban công Executive VIP và phòng điều khiển kỹ thuật toàn sân.",
+    "descriptionEn": "Highest +18m hospitality balcony suite and stadium match-control operations room.",
+    "glbPath": "/models/stadium/07_vip_suites_control.glb",
+    "extraGlbPaths": [],
+    "boundsMeters": [18, 4.5, 10],
+    "spawnPoint": [0.0, 18.9, -60.0],
+    "estimatedMB": 0.03,
+    "lazy": true,
+    "worldOffset": [0, 0, 0],
+    "floorLevel": 18.0,
+    "worldBounds": {
+      "min": [-9.0, 17.9, -65.0],
+      "max": [9.0, 22.5, -55.0]
+    },
+    "streamRadiusMeters": 56,
+    "connectedRoomIds": ["family-lounge"],
+    "isCoreTourStop": false,
+    "doorways": [
+      {
+        "id": "vip-exit",
+        "targetRoomId": "family-lounge",
+        "labelVi": "Xuống Tầng +14.0m",
+        "labelEn": "Stairs down to Level +14.0m",
+        "position": [-8.5, 18.0, -57.5],
+        "rotationY": 1.5708,
+        "width": 2.4,
+        "height": 2.6
+      }
+    ]
+  }
+]

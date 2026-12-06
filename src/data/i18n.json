@@ -1,0 +1,332 @@
+{
+  "vi": {
+    "siteTitle": "Old Trafford Pixel Art Fan Hub & 3D Tour",
+    "fanDisclaimer": "Dự án fan phi thương mại (không bán áo đấu) — không liên kết hay đại diện chính thức cho Manchester United F.C.",
+    "phaseBadge": "Đợt 5 / 5 — Sẵn sàng Deploy GitHub Pages (github.io)",
+    "phaseSummary": "Cấu hình VITE_BASE_PATH, helper assetUrl() cho subpath, workflow GitHub Actions CI/CD + Schedule Automation & git init.",
+    "languageLabel": "Ngôn ngữ",
+    "scaleTitle": "Quy chuẩn Tỉ lệ & Hiệu năng Bất biến",
+    "roomsTitle": "Bản đồ 7 Khu vực (Hub & Lazy-Loaded Rooms)",
+    "lazyBadge": "Lazy-load",
+    "initialBadge": "Tải ban đầu",
+    "verifyNotice": "verify: true = Cần kiểm chứng lại trước khi phát hành",
+    "controls": {
+      "firstPerson": "Ngôi thứ 1",
+      "thirdPerson": "Ngôi thứ 3",
+      "interact": "Tương tác",
+      "kitArchive": "Áo đấu Lịch sử",
+      "backToHub": "Quay lại Sân"
+    },
+    "metrics": {
+      "pitchLabel": "Kích thước sân cỏ",
+      "playerHeightLabel": "Chiều cao nhân vật",
+      "doorMinLabel": "Cửa tối thiểu",
+      "fpsTargetsLabel": "Mục tiêu FPS (Desktop / Mobile)",
+      "initialBudgetLabel": "Ngân sách tải đầu"
+    },
+    "hud": {
+      "positionLabel": "Tọa độ (m)",
+      "cameraModeLabel": "Góc nhìn (V)",
+      "qualityLabel": "Đồ họa",
+      "qualityAuto": "Tự động",
+      "qualityHigh": "Cao",
+      "qualityLow": "Tiết kiệm",
+      "desktopHint": "WASD: Di chuyển • Shift: Chạy • V: Đổi 1st/3rd • Click: Khóa chuột",
+      "mobileHint": "Cần gạt trái: Di chuyển • Vuốt phải: Xoay camera • V: Đổi góc nhìn",
+      "pointerLockPrompt": "Nhấp vào khung 3D để xoay camera (ESC để thoát)",
+      "pointerLockedActive": "Đang khóa chuột (nhấn ESC để mở)",
+      "doorwayTestLabel": "Cửa thử nghiệm chuẩn 1.20m × 2.40m",
+      "placeholderDemoOn": "Ẩn Placeholder 404",
+      "placeholderDemoOff": "Thử Placeholder 404",
+      "mobilePadToggle": "Cần gạt Mobile",
+      "loadingAssets": "Đang tải mô hình 3D...",
+      "specsToggle": "Thông số & 7 Khu",
+      "lightingDay": "Ban ngày",
+      "lightingNight": "Đêm đèn pha",
+      "audioOn": "Âm thanh sân: Bật",
+      "audioOff": "Âm thanh sân: Tắt",
+      "fpsLabel": "FPS",
+      "pixelFilterOn": "Pixel Retro: Bật",
+      "pixelFilterOff": "Pixel Retro: Tắt",
+      "seatLodLight": "Ghế iGPU: 45% (Nhẹ)",
+      "seatLodFull": "Ghế Đầy đủ: 100%"
+    },
+    "minimap": {
+      "title": "Radar Đa tầng (Walk-Only)",
+      "floorLabel": "Cao độ",
+      "stairsLegend": "Cầu thang / Dốc",
+      "walkOnlyHint": "Tự đi bộ qua hành lang & cầu thang để khám phá 21 khu",
+      "currentZoneLabel": "Đang ở"
+    },
+    "tourGuide": {
+      "title": "Hành trình Thực tế Old Trafford",
+      "exploredLabel": "Đã khám phá",
+      "nearestUnvisitedLabel": "Khu chưa thăm gần nhất",
+      "allExploredLabel": "Hoàn tất khám phá trọn bộ 21/21 khu vực!",
+      "elevationLabel": "Tầng cao độ"
+    },
+    "inspect": {
+      "promptHint": "Nhấn [E] hoặc chạm để xem chi tiết",
+      "tapButton": "Xem chi tiết",
+      "closeLabel": "Đóng (ESC)",
+      "sourceLabel": "Nguồn tham khảo",
+      "verifyBadge": "Cần kiểm chứng chéo (verify: true)",
+      "verifiedBadge": "Dữ kiện đã đối chiếu",
+      "sampleQuestionLabel": "Câu hỏi phỏng vấn mẫu",
+      "seatLabel": "Vị trí tủ số",
+      "countLabel": "Số danh hiệu"
+    },
+    "kitArchive": {
+      "title": "Phòng Trưng bày Áo đấu Lịch sử",
+      "subtitle": "Lưu giữ thiết kế & màu sắc các mẫu áo đấu biểu tượng qua các mùa giải — hoàn toàn phi thương mại.",
+      "seasonLabel": "Mùa giải",
+      "eraLabel": "Giai đoạn",
+      "nonCommercialBadge": "Trưng bày Lịch sử Phi thương mại — Không mua bán & Không logo bản quyền",
+      "selectKitHint": "Nhấn [E] hoặc chạm để xem chi tiết áo đấu"
+    },
+    "hub": {
+      "brandSubtitle": "Pixel Art Fan Hub · Desktop-First · Zero WebGL on Home",
+      "igpuBadge": "iGPU Safe Mode (Intel UHD Ready)",
+      "nonCommercialTag": "100% Phi thương mại — Không bán hàng",
+      "backToHub2D": "Thoát 3D / Về Hub 2D",
+      "loading3DTitle": "Đang khởi động Thế giới Old Trafford 3D...",
+      "loading3DSubtitle": "Nạp động Three.js + Rapier Physics + 7 gói Hub .glb (3.961 MB)",
+      "launch3DBtn": "BƯỚC VÀO OLD TRAFFORD 3D",
+      "igpuSafeNote": "Mẹo máy không GPU rời: ở Hub 2D WebGL hoàn toàn tắt (0% GPU). Khi vào 3D có thể chuyển Chất lượng sang Thấp nếu cần.",
+      "stadiumHeroTitle": "Nhà Hát Của Những Giấc Mơ — Tỉ lệ 1:1m",
+      "stadiumHeroBody": "Khám phá trực tiếp 21 khu vực liên thông từ mặt cỏ 105×68m, sảnh Bắc, đường hầm Munich 1910, phòng thay đồ, phòng họp báo đến quảng trường & khuôn viên xung quanh.",
+      "statsPitch": "Sân cỏ 1:1m",
+      "statsZones": "Khu vực liên thông",
+      "statsSeats": "Ghế GPU-instanced",
+      "statsBundle": "Gói tải Hub .glb",
+      "batch3ComingBadge": "Đợt 3 Preview — Đợt tới sẽ bổ sung Schedule Automation (Lịch, BXH, Tin RSS), Biên niên sử 1878+ mở rộng & Bộ sưu tập Danh hiệu đầy đủ.",
+      "pillars": {
+        "stadium": {
+          "label": "1. Old Trafford 3D",
+          "desc": "Sân cỏ, nội thất, sảnh lớn & khuôn viên 3D nạp lười theo yêu cầu"
+        },
+        "matchday": {
+          "label": "2. Matchday & Áo đấu",
+          "desc": "Lịch thi đấu, BXH, tin tức tự động & trưng bày áo đấu lịch sử"
+        },
+        "history": {
+          "label": "3. Lịch sử 1878+",
+          "desc": "Dòng thời gian từ Newton Heath 1878 đến Munich 1958 & 1999"
+        },
+        "honours": {
+          "label": "4. Danh hiệu CLB",
+          "desc": "Phòng cúp Pixel Art tổng hợp mọi danh hiệu quốc nội & châu Âu"
+        }
+      },
+      "previewCounts": {
+        "kitsReady": "Mẫu áo đấu lịch sử hiện có trong kho lưu trữ JSON",
+        "historyReady": "Cột mốc Lịch sử & Tưởng niệm Munich 1958 hiện có",
+        "honoursReady": "Nhóm danh hiệu tiêu biểu sẵn sàng hiển thị"
+      },
+      "matchdayUI": {
+        "fixturesTitle": "Lịch thi đấu & Kết quả gần đây",
+        "standingsTitle": "Bảng xếp hạng Premier League",
+        "newsTitle": "Tin mới nhất (RSS & Tự động hóa)",
+        "kitsTitle": "Bộ sưu tập Áo đấu qua các Mùa giải",
+        "updatedLabel": "Cập nhật",
+        "fallbackNotice": "Đang hiển thị dữ liệu mẫu tĩnh (sẽ tự động đồng bộ qua GitHub Actions Schedule)",
+        "filterAll": "Tất cả",
+        "filterHome": "Sân nhà",
+        "filterAway": "Sân khách",
+        "filterThird": "Áo thứ ba",
+        "filterEuropean": "Cúp châu Âu",
+        "colPos": "#",
+        "colClub": "Câu lạc bộ",
+        "colPlayed": "ST",
+        "colWon": "T",
+        "colDraw": "H",
+        "colLost": "B",
+        "colGd": "HS",
+        "colPts": "Đ",
+        "readMore": "Đọc nguồn gốc",
+        "vsLabel": "vs"
+      },
+      "historyUI": {
+        "timelineTitle": "Biên niên sử Câu lạc bộ (1878 – Hiện tại)",
+        "munichTitle": "Khu Tưởng niệm Munich 06/02/1958",
+        "munichSubtitle": "Flowers of Manchester — Kính cẩn tri ân 23 con người đã ngã xuống trong thảm họa hàng không Munich.",
+        "filterAllEras": "Mọi thời kỳ",
+        "milestonesCount": "cột mốc lịch sử"
+      },
+      "honoursUI": {
+        "cabinetTitle": "Phòng Danh hiệu Toàn tập (Pixel Trophy Cabinet)",
+        "totalTitlesLabel": "Tổng số danh hiệu ghi nhận",
+        "filterAll": "Toàn bộ",
+        "filterDomestic": "Quốc nội Anh",
+        "filterEuropean": "Châu Âu",
+        "filterGlobal": "Thế giới",
+        "honoursBreakdown": "Phân bổ theo đấu trường"
+      }
+    }
+  },
+  "en": {
+    "siteTitle": "Old Trafford Pixel Art Fan Hub & 3D Tour",
+    "fanDisclaimer": "Unofficial non-commercial fan project (no merchandise sales) — not affiliated with or endorsed by Manchester United F.C.",
+    "phaseBadge": "Batch 5 / 5 — GitHub Pages (github.io) Deployment Ready",
+    "phaseSummary": "Configured dynamic VITE_BASE_PATH, assetUrl() subpath resolver, GitHub Actions Pages CI/CD + Matchday Cron & git repo init.",
+    "languageLabel": "Language",
+    "scaleTitle": "Immutable Scale & Performance Standards",
+    "roomsTitle": "7-Zone Map (Hub & Lazy-Loaded Rooms)",
+    "lazyBadge": "Lazy-load",
+    "initialBadge": "Initial hub",
+    "verifyNotice": "verify: true = Requires fact verification before release",
+    "controls": {
+      "firstPerson": "1st Person",
+      "thirdPerson": "3rd Person",
+      "interact": "Interact",
+      "kitArchive": "Kit Archive",
+      "backToHub": "Back to Pitch"
+    },
+    "metrics": {
+      "pitchLabel": "Pitch dimensions",
+      "playerHeightLabel": "Visitor height",
+      "doorMinLabel": "Minimum doorway width",
+      "fpsTargetsLabel": "Target FPS (Desktop / Mobile)",
+      "initialBudgetLabel": "Initial payload budget"
+    },
+    "hud": {
+      "positionLabel": "Position (m)",
+      "cameraModeLabel": "Camera (V)",
+      "qualityLabel": "Quality",
+      "qualityAuto": "Auto",
+      "qualityHigh": "High",
+      "qualityLow": "Low",
+      "desktopHint": "WASD: Move • Shift: Sprint • V: 1st/3rd • Click: Mouse Look",
+      "mobileHint": "Left Stick: Move • Right Pad: Look • Toggle 1st/3rd",
+      "pointerLockPrompt": "Click 3D viewport for mouse look (ESC to release)",
+      "pointerLockedActive": "Mouse locked (press ESC to release)",
+      "doorwayTestLabel": "Calibration Doorway 1.20m × 2.40m",
+      "placeholderDemoOn": "Hide 404 Placeholder",
+      "placeholderDemoOff": "Test 404 Placeholder",
+      "mobilePadToggle": "Mobile Pad",
+      "loadingAssets": "Loading 3D assets...",
+      "specsToggle": "Specs & Zones",
+      "lightingDay": "Daylight",
+      "lightingNight": "Floodlit Night",
+      "audioOn": "Ambience: On",
+      "audioOff": "Ambience: Off",
+      "fpsLabel": "FPS",
+      "pixelFilterOn": "Pixel Retro: On",
+      "pixelFilterOff": "Pixel Retro: Off",
+      "seatLodLight": "iGPU Seats: 45%",
+      "seatLodFull": "Full Seats: 100%"
+    },
+    "minimap": {
+      "title": "Multi-Floor Radar (Walk-Only)",
+      "floorLabel": "Level",
+      "stairsLegend": "Stairs / Ramp",
+      "walkOnlyHint": "Walk physically through tunnels & stairs to explore all 21 zones",
+      "currentZoneLabel": "Current"
+    },
+    "tourGuide": {
+      "title": "Old Trafford Real Walk Tracker",
+      "exploredLabel": "Explored",
+      "nearestUnvisitedLabel": "Nearest unvisited zone",
+      "allExploredLabel": "All 21/21 zones explored on foot!",
+      "elevationLabel": "Elevation"
+    },
+    "inspect": {
+      "promptHint": "Press [E] or tap to inspect",
+      "tapButton": "Inspect",
+      "closeLabel": "Close (ESC)",
+      "sourceLabel": "Reference Source",
+      "verifyBadge": "Needs cross-verification (verify: true)",
+      "verifiedBadge": "Verified historical fact",
+      "sampleQuestionLabel": "Sample Press Question",
+      "seatLabel": "Locker Seat",
+      "countLabel": "Titles"
+    },
+    "kitArchive": {
+      "title": "Historical Kit Archive Hall",
+      "subtitle": "Celebrating iconic jersey designs across club eras — strictly historical & non-commercial.",
+      "seasonLabel": "Season",
+      "eraLabel": "Era",
+      "nonCommercialBadge": "Non-Commercial Historical Archive — Zero Sales & Zero Copyrighted Crests",
+      "selectKitHint": "Press [E] or tap to inspect kit history"
+    },
+    "hub": {
+      "brandSubtitle": "Pixel Art Fan Hub · Desktop-First · Zero WebGL on Home",
+      "igpuBadge": "iGPU Safe Mode (Intel UHD Ready)",
+      "nonCommercialTag": "100% Non-Commercial — No Sales",
+      "backToHub2D": "Exit 3D / Back to Hub",
+      "loading3DTitle": "Booting Old Trafford 3D World...",
+      "loading3DSubtitle": "Lazy-loading Three.js + Rapier Physics + 7 Hub .glb bundles (3.961 MB)",
+      "launch3DBtn": "ENTER OLD TRAFFORD 3D",
+      "igpuSafeNote": "Integrated-GPU tip: WebGL stays completely off in the 2D Hub (0% GPU). Inside 3D you can switch Quality to Low anytime.",
+      "stadiumHeroTitle": "The Theatre of Dreams — True 1:1m Scale",
+      "stadiumHeroBody": "Walk seamlessly through all 21 connected zones: 105×68m turf, North Atrium, 1910 Munich Tunnel, dressing rooms, press suite, and surrounding plaza.",
+      "statsPitch": "1:1m Pitch",
+      "statsZones": "Connected Zones",
+      "statsSeats": "GPU-Instanced Seats",
+      "statsBundle": "Hub .glb Bundle",
+      "batch3ComingBadge": "Batch 3 Preview — Next batch adds Schedule Automation (Fixtures, Standings, RSS News), expanded 1878+ timeline & full trophy cabinet.",
+      "pillars": {
+        "stadium": {
+          "label": "1. Old Trafford 3D",
+          "desc": "Lazy-mounted 3D stadium interior, exterior plazas & campus"
+        },
+        "matchday": {
+          "label": "2. Matchday & Kits",
+          "desc": "Automated fixtures, standings, RSS news & historical kit gallery"
+        },
+        "history": {
+          "label": "3. Club History 1878+",
+          "desc": "Timeline from Newton Heath 1878 through Munich 1958 & 1999"
+        },
+        "honours": {
+          "label": "4. Club Honours",
+          "desc": "Pixel Art trophy shelf across domestic & European competitions"
+        }
+      },
+      "previewCounts": {
+        "kitsReady": "Historical club kit entries currently archived in JSON",
+        "historyReady": "History & Munich 1958 memorial entries ready",
+        "honoursReady": "Major trophy collections ready for display"
+      },
+      "matchdayUI": {
+        "fixturesTitle": "Fixtures & Recent Results",
+        "standingsTitle": "Premier League Standings",
+        "newsTitle": "Latest News (RSS & Automation)",
+        "kitsTitle": "Historical Season Kits Archive",
+        "updatedLabel": "Updated",
+        "fallbackNotice": "Showing static fallback snapshot (auto-synced via GitHub Actions Schedule)",
+        "filterAll": "All Kits",
+        "filterHome": "Home",
+        "filterAway": "Away",
+        "filterThird": "Third",
+        "filterEuropean": "European",
+        "colPos": "#",
+        "colClub": "Club",
+        "colPlayed": "P",
+        "colWon": "W",
+        "colDraw": "D",
+        "colLost": "L",
+        "colGd": "GD",
+        "colPts": "Pts",
+        "readMore": "Read Source",
+        "vsLabel": "vs"
+      },
+      "historyUI": {
+        "timelineTitle": "Club History Chronicle (1878 – Present)",
+        "munichTitle": "Munich Memorial — 6 February 1958",
+        "munichSubtitle": "Flowers of Manchester — Respectfully remembering the 23 lives lost in the Munich Air Disaster.",
+        "filterAllEras": "All Eras",
+        "milestonesCount": "historical milestones"
+      },
+      "honoursUI": {
+        "cabinetTitle": "Complete Club Honours (Pixel Trophy Cabinet)",
+        "totalTitlesLabel": "Total recorded trophies",
+        "filterAll": "All Honours",
+        "filterDomestic": "Domestic",
+        "filterEuropean": "European",
+        "filterGlobal": "Global",
+        "honoursBreakdown": "Breakdown by competition tier"
+      }
+    }
+  }
+}

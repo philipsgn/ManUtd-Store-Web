@@ -1,0 +1,30 @@
+[
+  {
+    "id": "manager-podium",
+    "titleVi": "Bục phát biểu HLV",
+    "titleEn": "Manager Press Podium",
+    "descriptionVi": "Khu vực trả lời phỏng vấn báo chí trước và sau mỗi trận đấu tại sân nhà.",
+    "descriptionEn": "Podium where pre-match and post-match media briefings take place.",
+    "promptSampleVi": "Cảm nhận của HLV về bầu không khí tại sân hôm nay?",
+    "promptSampleEn": "What are your thoughts on the atmosphere inside the stadium today?",
+    "sourceUrl": "https://www.manutd.com/en/visit-old-trafford/museum-stadium-tour",
+    "verify": true,
+    "glbPath": "/models/press/press_podium.glb",
+    "dimensionsMeters": [2.4, 1.2, 0.9],
+    "positionMeters": [0, 0, -3.5]
+  },
+  {
+    "id": "media-backdrop",
+    "titleVi": "Phông nền họp báo (Fan Concept)",
+    "titleEn": "Press Room Backdrop (Fan Concept)",
+    "descriptionVi": "Phông nền mô phỏng phi thương mại (không gắn logo nhà tài trợ bản quyền).",
+    "descriptionEn": "Non-commercial conceptual backdrop without copyrighted sponsor logos.",
+    "promptSampleVi": "Kế hoạch xoay tua đội hình ở lịch thi đấu sắp tới?",
+    "promptSampleEn": "How do you plan to manage squad rotation in the upcoming fixtures?",
+    "sourceUrl": "https://www.manutd.com/en/visit-old-trafford/museum-stadium-tour",
+    "verify": true,
+    "glbPath": "/models/press/press_backdrop.glb",
+    "dimensionsMeters": [4.5, 2.6, 0.25],
+    "positionMeters": [0, 0, -4.6]
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "updatedAt": "2026-12-06T12:00:00Z",
+  "source": "BBC Sport Football RSS Fallback Snapshot",
+  "isFallback": true,
+  "items": [
+    {
+      "id": "fallback-news-ot-hub",
+      "title": "Old Trafford Matchday Hub configured for automated RSS & fixture sync",
+      "summary": "Scheduled GitHub Actions workflow refreshes fixtures, league table and BBC Sport Manchester United RSS headlines into static JSON files.",
+      "publishedAt": "2026-12-06T12:00:00Z",
+      "source": "BBC Sport Football",
+      "sourceUrl": "https://www.bbc.com/sport/football/teams/manchester-united",
+      "verify": true
+    },
+    {
+      "id": "fallback-news-architecture",
+      "title": "Theatre of Dreams: Preserving Manchester United stadium history since 1910",
+      "summary": "Explore the 1910 Central Tunnel, Stretford End, Sir Alex Ferguson Stand, and the surrounding plaza at 1:1m real-world scale.",
+      "publishedAt": "2026-12-05T09:00:00Z",
+      "source": "Manchester United History Archive",
+      "sourceUrl": "https://www.manutd.com/en/history",
+      "verify": false
+    }
+  ]
+}

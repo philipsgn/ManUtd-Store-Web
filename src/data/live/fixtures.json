@@ -1,0 +1,44 @@
+{
+  "updatedAt": "2026-12-06T12:00:00Z",
+  "source": "Static Matchday Fallback Snapshot (football-data.org template)",
+  "isFallback": true,
+  "verify": true,
+  "items": [
+    {
+      "id": "fallback-pl-old-trafford",
+      "utcDate": "2026-12-12T15:00:00Z",
+      "status": "SCHEDULED",
+      "competition": "Premier League",
+      "homeTeam": "Manchester United FC",
+      "awayTeam": "Tottenham Hotspur FC",
+      "homeScore": null,
+      "awayScore": null,
+      "venue": "Old Trafford",
+      "sourceUrl": "https://www.football-data.org/"
+    },
+    {
+      "id": "fallback-pl-away-fixture",
+      "utcDate": "2026-12-19T17:30:00Z",
+      "status": "SCHEDULED",
+      "competition": "Premier League",
+      "homeTeam": "Aston Villa FC",
+      "awayTeam": "Manchester United FC",
+      "homeScore": null,
+      "awayScore": null,
+      "venue": "Villa Park",
+      "sourceUrl": "https://www.football-data.org/"
+    },
+    {
+      "id": "fallback-pl-recent-sample",
+      "utcDate": "2026-12-05T15:00:00Z",
+      "status": "FINISHED",
+      "competition": "Premier League",
+      "homeTeam": "Manchester United FC",
+      "awayTeam": "Everton FC",
+      "homeScore": 2,
+      "awayScore": 0,
+      "venue": "Old Trafford",
+      "sourceUrl": "https://www.football-data.org/"
+    }
+  ]
+}

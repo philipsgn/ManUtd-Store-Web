@@ -1,0 +1,47 @@
+[
+  {
+    "id": "locker-01",
+    "seatNumber": 1,
+    "roleVi": "Vị trí Thủ môn",
+    "roleEn": "Goalkeeper Bay",
+    "labelVi": "Tủ số 01 — Thủ môn",
+    "labelEn": "Locker #01 — Goalkeeper",
+    "notesVi": "Tủ đồ minh họa khu vực thủ môn (tên cầu thủ cụ thể thay đổi theo từng mùa giải nên gắn verify).",
+    "notesEn": "Representative goalkeeper locker bay (specific player assignments vary by season).",
+    "sourceUrl": "https://www.manutd.com/en/players-and-staff/first-team",
+    "verify": true,
+    "glbPath": "/models/dressing/locker_unit.glb",
+    "dimensionsMeters": [0.9, 2.1, 0.6],
+    "positionMeters": [-4, 0, -4]
+  },
+  {
+    "id": "locker-02",
+    "seatNumber": 8,
+    "roleVi": "Vị trí Tiền vệ / Đội trưởng",
+    "roleEn": "Midfield / Captain Bay",
+    "labelVi": "Tủ số 08 — Tiền vệ trung tâm",
+    "labelEn": "Locker #08 — Central Midfield",
+    "notesVi": "Tủ đồ minh họa khu vực trung tuyến; kiểm tra danh sách đội hình hiện hành trước khi gắn tên thật.",
+    "notesEn": "Representative midfield locker bay; verify active squad roster before attaching player names.",
+    "sourceUrl": "https://www.manutd.com/en/players-and-staff/first-team",
+    "verify": true,
+    "glbPath": "/models/dressing/locker_unit.glb",
+    "dimensionsMeters": [0.9, 2.1, 0.6],
+    "positionMeters": [0, 0, -4]
+  },
+  {
+    "id": "tactics-table",
+    "seatNumber": 99,
+    "roleVi": "Bàn chiến thuật trung tâm",
+    "roleEn": "Central Tactics Desk",
+    "labelVi": "Bàn chiến thuật phòng thay đồ",
+    "labelEn": "Dressing Room Tactics Table",
+    "notesVi": "Bàn đặt giữa phòng thay đồ phục vụ trao đổi chiến thuật trước trận và giờ nghỉ giữa hiệp.",
+    "notesEn": "Central table used for pre-match and half-time tactical briefings.",
+    "sourceUrl": "https://www.manutd.com/en/visit-old-trafford/museum-stadium-tour",
+    "verify": true,
+    "glbPath": "/models/dressing/tactics_table.glb",
+    "dimensionsMeters": [2.0, 0.85, 1.1],
+    "positionMeters": [0, 0, 0]
+  }
+]

@@ -1,0 +1,501 @@
+{
+  "walkways": [
+    {
+      "id": "walk-pitch-tunnel",
+      "fromRoomId": "stadium-hub",
+      "toRoomId": "players-tunnel",
+      "start": [-58.8, 0.0, 40.4],
+      "end": [-57.5, -1.5, 54.2],
+      "width": 3.6,
+      "height": 2.9,
+      "style": "tunnel",
+      "enclosed": true,
+      "renderGeometry": false
+    },
+    {
+      "id": "walk-tunnel-away",
+      "fromRoomId": "players-tunnel",
+      "toRoomId": "away-dressing",
+      "start": [-57.5, -1.5, 56.0],
+      "end": [-62.0, -1.5, 56.0],
+      "width": 3.2,
+      "height": 2.9,
+      "style": "tunnel",
+      "enclosed": true,
+      "renderGeometry": false
+    },
+    {
+      "id": "walk-tunnel-home",
+      "fromRoomId": "players-tunnel",
+      "toRoomId": "dressing-room",
+      "start": [-57.5, -1.5, 56.0],
+      "end": [-45.0, -1.5, 56.0],
+      "width": 3.2,
+      "height": 2.9,
+      "style": "tunnel",
+      "enclosed": true,
+      "renderGeometry": false
+    },
+    {
+      "id": "walk-home-officials",
+      "fromRoomId": "dressing-room",
+      "toRoomId": "officials-doping",
+      "start": [-44.0, -1.5, 52.0],
+      "end": [-44.0, -1.5, 56.5],
+      "width": 2.6,
+      "height": 2.8,
+      "style": "concrete",
+      "enclosed": true
+    },
+    {
+      "id": "walk-home-warmup",
+      "fromRoomId": "dressing-room",
+      "toRoomId": "warmup-hydro",
+      "start": [-45.0, -1.5, 56.0],
+      "end": [-28.0, -1.5, 56.0],
+      "width": 3.2,
+      "height": 2.9,
+      "style": "tunnel",
+      "enclosed": true,
+      "renderGeometry": false
+    },
+    {
+      "id": "walk-warmup-press",
+      "fromRoomId": "warmup-hydro",
+      "toRoomId": "press-room",
+      "start": [-28.0, -1.5, 56.0],
+      "end": [-10.6, -1.5, 56.0],
+      "width": 3.2,
+      "height": 2.9,
+      "style": "concrete",
+      "enclosed": true,
+      "renderGeometry": false
+    },
+    {
+      "id": "walk-press-obvan",
+      "fromRoomId": "press-room",
+      "toRoomId": "ob-van-bay",
+      "start": [-4.5, -1.5, 50.0],
+      "end": [0.5, -2.0, 50.0],
+      "width": 3.0,
+      "height": 3.0,
+      "style": "concrete",
+      "enclosed": true
+    },
+    {
+      "id": "walk-obvan-pump",
+      "fromRoomId": "ob-van-bay",
+      "toRoomId": "pitch-pump-room",
+      "start": [28.0, -2.0, 50.0],
+      "end": [32.5, -2.5, 50.0],
+      "width": 2.8,
+      "height": 2.8,
+      "style": "concrete",
+      "enclosed": true
+    },
+    {
+      "id": "walk-pump-substation",
+      "fromRoomId": "pitch-pump-room",
+      "toRoomId": "basement-substation",
+      "start": [42.5, -2.5, 50.0],
+      "end": [47.5, -2.5, 50.0],
+      "width": 2.8,
+      "height": 2.8,
+      "style": "concrete",
+      "enclosed": true
+    },
+    {
+      "id": "walk-pitch-megastore",
+      "fromRoomId": "stadium-hub",
+      "toRoomId": "megastore",
+      "start": [56.0, 0.0, 0.0],
+      "end": [70.0, 0.0, 0.0],
+      "width": 3.6,
+      "height": 3.0,
+      "style": "glass",
+      "enclosed": true
+    },
+    {
+      "id": "walk-megastore-plaza",
+      "fromRoomId": "megastore",
+      "toRoomId": "stadium-hub",
+      "start": [86.0, 0.0, 0.0],
+      "end": [96.0, 0.0, 0.0],
+      "width": 3.6,
+      "height": 3.0,
+      "style": "glass",
+      "enclosed": false
+    },
+    {
+      "id": "walk-megastore-munich",
+      "fromRoomId": "megastore",
+      "toRoomId": "munich-memorial",
+      "start": [78.0, 0.0, 7.0],
+      "end": [78.0, 0.0, 23.5],
+      "width": 3.2,
+      "height": 3.0,
+      "style": "plaza",
+      "enclosed": false
+    },
+    {
+      "id": "walk-pitch-munich",
+      "fromRoomId": "stadium-hub",
+      "toRoomId": "munich-memorial",
+      "start": [56.0, 0.0, 28.0],
+      "end": [72.5, 0.0, 28.0],
+      "width": 3.0,
+      "height": 2.9,
+      "style": "plaza",
+      "enclosed": false
+    },
+    {
+      "id": "walk-pitch-stretford",
+      "fromRoomId": "stadium-hub",
+      "toRoomId": "stretford-stairs",
+      "start": [-56.0, 0.0, 0.0],
+      "end": [-65.0, 0.0, 0.0],
+      "width": 3.4,
+      "height": 3.0,
+      "style": "concrete",
+      "enclosed": true
+    },
+    {
+      "id": "walk-stretford-concourse",
+      "fromRoomId": "stretford-stairs",
+      "toRoomId": "north-concourse",
+      "start": [-65.0, 3.2, -13.5],
+      "end": [-53.0, 3.2, -46.0],
+      "width": 3.2,
+      "height": 3.0,
+      "style": "concrete",
+      "enclosed": true
+    },
+    {
+      "id": "walk-pitch-museum",
+      "fromRoomId": "stadium-hub",
+      "toRoomId": "museum-lobby",
+      "start": [0.0, 0.0, -90.0],
+      "end": [0.0, 0.0, -82.0],
+      "width": 4.0,
+      "height": 3.2,
+      "style": "plaza",
+      "enclosed": false
+    },
+    {
+      "id": "walk-trophy-history",
+      "fromRoomId": "trophy-room",
+      "toRoomId": "history-gallery",
+      "start": [7.5, 8.0, -68.0],
+      "end": [14.5, 8.0, -74.0],
+      "width": 3.0,
+      "height": 3.0,
+      "style": "glass",
+      "enclosed": true
+    },
+    {
+      "id": "walk-family-kitchen",
+      "fromRoomId": "family-lounge",
+      "toRoomId": "vip-kitchen",
+      "start": [-13.5, 14.0, -65.0],
+      "end": [17.5, 14.0, -65.0],
+      "width": 3.0,
+      "height": 3.0,
+      "style": "concrete",
+      "enclosed": true
+    }
+  ],
+  "staircases": [
+    {
+      "id": "stair-basement-munich",
+      "fromRoomId": "basement-substation",
+      "toRoomId": "munich-memorial",
+      "labelVi": "Cầu thang Hầm Nam lên Khu Munich",
+      "labelEn": "South Basement Exit Stairs to Munich Memorial",
+      "flights": [
+        {
+          "start": [63.0, -2.5, 51.0],
+          "end": [76.5, 0.0, 33.0],
+          "width": 2.8
+        }
+      ]
+    },
+    {
+      "id": "stair-press-tv",
+      "fromRoomId": "press-room",
+      "toRoomId": "tv-studio",
+      "labelVi": "Cầu thang bê tông lên TV Studio (+12m)",
+      "labelEn": "South Concrete Stairwell to TV Studio (+12m)",
+      "flights": [
+        {
+          "start": [-6.0, -1.2, 55.5],
+          "end": [-16.5, 3.2, 55.5],
+          "width": 2.4
+        },
+        {
+          "start": [-16.5, 3.2, 58.5],
+          "end": [-6.0, 7.6, 58.5],
+          "width": 2.4
+        },
+        {
+          "start": [-6.0, 7.6, 55.5],
+          "end": [4.0, 12.0, 53.5],
+          "width": 2.4
+        }
+      ]
+    },
+    {
+      "id": "stair-stretford-concourse",
+      "fromRoomId": "stretford-stairs",
+      "toRoomId": "north-concourse",
+      "labelVi": "Cầu thang Stretford lên Concourse (+3.2m)",
+      "labelEn": "Stretford Stairs to North Concourse (+3.2m)",
+      "flights": [
+        {
+          "start": [-65.0, 0.0, -1.0],
+          "end": [-65.0, 3.2, -14.0],
+          "width": 3.0
+        }
+      ]
+    },
+    {
+      "id": "stair-vomitory-west",
+      "fromRoomId": "stadium-hub",
+      "toRoomId": "north-concourse",
+      "labelVi": "Đường dốc Vomitory Tây Bắc (+3.2m)",
+      "labelEn": "NW Vomitory Ramp to Concourse (+3.2m)",
+      "flights": [
+        {
+          "start": [-22.0, 0.0, -34.5],
+          "end": [-22.0, 3.2, -45.0],
+          "width": 3.0
+        }
+      ]
+    },
+    {
+      "id": "stair-vomitory-east",
+      "fromRoomId": "stadium-hub",
+      "toRoomId": "north-concourse",
+      "labelVi": "Đường dốc Vomitory Đông Bắc (+3.2m)",
+      "labelEn": "NE Vomitory Ramp to Concourse (+3.2m)",
+      "flights": [
+        {
+          "start": [22.0, 0.0, -34.5],
+          "end": [22.0, 3.2, -45.0],
+          "width": 3.0
+        }
+      ]
+    },
+    {
+      "id": "stair-concourse-lobby",
+      "fromRoomId": "north-concourse",
+      "toRoomId": "museum-lobby",
+      "labelVi": "Dốc nối Concourse xuống Sảnh Bảo tàng",
+      "labelEn": "Ramp from Concourse down to Museum Lobby",
+      "flights": [
+        {
+          "start": [0.0, 3.2, -47.5],
+          "end": [0.0, 0.0, -72.0],
+          "width": 3.2
+        }
+      ]
+    },
+    {
+      "id": "stair-lobby-trophy",
+      "fromRoomId": "museum-lobby",
+      "toRoomId": "trophy-room",
+      "labelVi": "Đại sảnh Cầu thang lên Phòng Cúp (+8.0m)",
+      "labelEn": "Grand Museum Staircase to Trophy Room (+8.0m)",
+      "flights": [
+        {
+          "start": [0.0, 0.0, -81.0],
+          "end": [-10.0, 4.0, -81.0],
+          "width": 3.0
+        },
+        {
+          "start": [-10.0, 4.0, -76.0],
+          "end": [0.0, 8.0, -69.5],
+          "width": 3.0
+        }
+      ]
+    },
+    {
+      "id": "stair-trophy-family",
+      "fromRoomId": "trophy-room",
+      "toRoomId": "family-lounge",
+      "labelVi": "Cầu thang lên Family Lounge & Suite (+14.0m)",
+      "labelEn": "Stairs to Family Lounge & Manchester Suite (+14.0m)",
+      "flights": [
+        {
+          "start": [-8.0, 8.0, -66.0],
+          "end": [-18.0, 11.0, -66.0],
+          "width": 2.6
+        },
+        {
+          "start": [-18.0, 11.0, -62.0],
+          "end": [-11.5, 14.0, -62.0],
+          "width": 2.6
+        }
+      ]
+    },
+    {
+      "id": "stair-family-vip",
+      "fromRoomId": "family-lounge",
+      "toRoomId": "vip-suites",
+      "labelVi": "Cầu thang lên Khoang VIP & Control Box (+18.0m)",
+      "labelEn": "Penthouse Stairs to VIP Suites & Control Box (+18.0m)",
+      "flights": [
+        {
+          "start": [-17.5, 14.0, -57.5],
+          "end": [-7.5, 18.0, -57.5],
+          "width": 2.6
+        }
+      ]
+    }
+  ],
+  "signs": [
+    {
+      "id": "sign-pitch-tunnel",
+      "position": [-52.0, 2.4, 33.5],
+      "rotationY": 3.14159,
+      "textVi": "ĐƯỜNG HÀM CẦU THỦ & PHÒNG THAY ĐỒ",
+      "textEn": "PLAYERS' TUNNEL & DRESSING ROOMS",
+      "floorLabel": "▼ -1.5m",
+      "arrow": "down"
+    },
+    {
+      "id": "sign-pitch-vomitory-w",
+      "position": [-22.0, 2.4, -34.0],
+      "rotationY": 0,
+      "textVi": "VOMITORY BẮC → CONCOURSE & BẢO TÀNG",
+      "textEn": "NORTH VOMITORY → CONCOURSE & MUSEUM",
+      "floorLabel": "▲ +3.2m",
+      "arrow": "up"
+    },
+    {
+      "id": "sign-pitch-vomitory-e",
+      "position": [22.0, 2.4, -34.0],
+      "rotationY": 0,
+      "textVi": "VOMITORY BẮC → PHÒNG CÚP & LỊCH SỬ",
+      "textEn": "NORTH VOMITORY → TROPHY & HISTORY",
+      "floorLabel": "▲ +3.2m / +8.0m",
+      "arrow": "up"
+    },
+    {
+      "id": "sign-pitch-megastore",
+      "position": [56.5, 2.4, 0.0],
+      "rotationY": -1.5708,
+      "textVi": "MEGASTORE ĐÔNG & QUẢNG TRƯỜNG BUSBY",
+      "textEn": "EAST MEGASTORE & BUSBY PLAZA",
+      "floorLabel": "0.0m",
+      "arrow": "straight"
+    },
+    {
+      "id": "sign-pitch-munich",
+      "position": [56.5, 2.4, 28.0],
+      "rotationY": -1.5708,
+      "textVi": "KHU TƯỞNG NIỆM MUNICH 1958",
+      "textEn": "MUNICH 1958 MEMORIAL HALL",
+      "floorLabel": "0.0m",
+      "arrow": "straight"
+    },
+    {
+      "id": "sign-pitch-stretford",
+      "position": [-56.5, 2.4, 0.0],
+      "rotationY": 1.5708,
+      "textVi": "STRETFORD END, DENIS LAW & CONCOURSE",
+      "textEn": "STRETFORD END, DENIS LAW & CONCOURSE",
+      "floorLabel": "0.0m / ▲ +3.2m",
+      "arrow": "straight"
+    },
+    {
+      "id": "sign-tunnel-junction",
+      "position": [-55.2, 0.7, 46.5],
+      "rotationY": 3.14159,
+      "textVi": "ĐỘI KHÁCH ◄ | ► ĐỘI NHÀ • HỌP BÁO",
+      "textEn": "AWAY ◄ | ► HOME • PRESS ROOM",
+      "floorLabel": "-1.5m",
+      "arrow": "right"
+    },
+    {
+      "id": "sign-dressing-warmup",
+      "position": [-39.5, 0.7, 48.0],
+      "rotationY": -1.5708,
+      "textVi": "WARM-UP / HYDRO → HỌP BÁO → HẦM XE OB",
+      "textEn": "WARM-UP / HYDRO → PRESS → OB VAN BAY",
+      "floorLabel": "-1.5m",
+      "arrow": "straight"
+    },
+    {
+      "id": "sign-press-tv",
+      "position": [-6.0, 0.9, 54.0],
+      "rotationY": 3.14159,
+      "textVi": "CẦU THANG BỘ LÊN TRƯỜNG QUAY TV",
+      "textEn": "STAIRS TO TV BROADCAST STUDIO",
+      "floorLabel": "▲ +12.0m",
+      "arrow": "up"
+    },
+    {
+      "id": "sign-substation-exit",
+      "position": [63.0, -0.3, 50.0],
+      "rotationY": -1.5708,
+      "textVi": "LỐI LÊN KHU MUNICH & QUẢNG TRƯỜNG ĐÔNG",
+      "textEn": "STAIRS UP TO MUNICH & EAST PLAZA",
+      "floorLabel": "▲ 0.0m",
+      "arrow": "up"
+    },
+    {
+      "id": "sign-lobby-trophy",
+      "position": [0.0, 2.4, -79.5],
+      "rotationY": 1.5708,
+      "textVi": "ĐẠI CẦU THANG LÊN PHÒNG CÚP & LỊCH SỬ",
+      "textEn": "GRAND STAIRS TO TROPHY ROOM & HISTORY",
+      "floorLabel": "▲ +8.0m",
+      "arrow": "up"
+    },
+    {
+      "id": "sign-trophy-history",
+      "position": [7.5, 10.2, -68.0],
+      "rotationY": -1.5708,
+      "textVi": "CẦU KÍNH SANG PHÒNG LỊCH SỬ & RED CAFÉ",
+      "textEn": "SKYBRIDGE TO HISTORY GALLERY & RED CAFÉ",
+      "floorLabel": "+8.0m",
+      "arrow": "straight"
+    },
+    {
+      "id": "sign-trophy-family",
+      "position": [-7.5, 10.2, -66.0],
+      "rotationY": 1.5708,
+      "textVi": "CẦU THANG LÊN MANCHESTER SUITE & VIP",
+      "textEn": "STAIRS TO MANCHESTER SUITE & VIP",
+      "floorLabel": "▲ +14.0m",
+      "arrow": "up"
+    },
+    {
+      "id": "sign-family-kitchen",
+      "position": [-13.0, 16.2, -65.0],
+      "rotationY": -1.5708,
+      "textVi": "HÀNH LANG SANG BẾP TRUNG TÂM VIP",
+      "textEn": "CORRIDOR TO VIP CATERING KITCHEN",
+      "floorLabel": "+14.0m",
+      "arrow": "straight"
+    },
+    {
+      "id": "sign-family-vip",
+      "position": [-17.5, 16.2, -57.5],
+      "rotationY": -1.5708,
+      "textVi": "LÊN KHOANG VIP & PHÒNG ĐIỀU HÀNH",
+      "textEn": "STAIRS TO EXECUTIVE VIP & CONTROL BOX",
+      "floorLabel": "▲ +18.0m",
+      "arrow": "up"
+    },
+    {
+      "id": "sign-concourse-lobby",
+      "position": [0.0, 5.4, -47.5],
+      "rotationY": 0,
+      "textVi": "XUỐNG SẢNH BẢO TÀNG & QUẢNG TRƯỜNG BẮC",
+      "textEn": "DOWN TO MUSEUM LOBBY & NORTH PLAZA",
+      "floorLabel": "▼ 0.0m",
+      "arrow": "down"
+    }
+  ]
+}

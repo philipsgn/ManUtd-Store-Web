@@ -1,0 +1,116 @@
+:root {
+  --px-bg: #0b0d12;
+  --px-surface: #141824;
+  --px-surface-alt: #1c2233;
+  --px-crimson: #da291c;
+  --px-gold: #d4af37;
+  --px-cream: #f4ecd8;
+  --px-border: #2d3548;
+}
+
+body {
+  font-family: 'Chakra Petch', system-ui, -apple-system, sans-serif;
+  background-color: var(--px-bg);
+  color: var(--px-cream);
+}
+
+.pixel-bg-grid {
+  background-color: var(--px-bg);
+  background-image:
+    linear-gradient(to right, rgba(45, 53, 72, 0.24) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(45, 53, 72, 0.24) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.pixel-panel {
+  background-color: var(--px-surface);
+  border: 2px solid var(--px-border);
+  box-shadow: 4px 4px 0 #000000;
+  border-radius: 0;
+}
+
+.pixel-panel-crimson {
+  background-color: var(--px-surface);
+  border: 2px solid var(--px-crimson);
+  box-shadow: 4px 4px 0 #000000;
+  border-radius: 0;
+}
+
+.pixel-panel-gold {
+  background-color: var(--px-surface-alt);
+  border: 2px solid var(--px-gold);
+  box-shadow: 4px 4px 0 #000000;
+  border-radius: 0;
+}
+
+.pixel-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border: 2px solid var(--px-border);
+  background-color: var(--px-surface-alt);
+  color: var(--px-cream);
+  box-shadow: 3px 3px 0 #000000;
+  border-radius: 0;
+  transition: transform 80ms steps(2), background-color 80ms linear, border-color 80ms linear;
+}
+
+.pixel-btn:hover {
+  border-color: var(--px-gold);
+  color: var(--px-gold);
+  transform: translate(-1px, -1px);
+}
+
+.pixel-btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 #000000;
+}
+
+.pixel-btn-primary {
+  border-color: #ff6b60;
+  background-color: var(--px-crimson);
+  color: #ffffff;
+}
+
+.pixel-btn-primary:hover {
+  border-color: var(--px-gold);
+  background-color: #b81f14;
+  color: #ffffff;
+}
+
+.pixel-btn-gold {
+  border-color: #f6dc7a;
+  background-color: var(--px-gold);
+  color: #0b0d12;
+  font-weight: 700;
+}
+
+.pixel-btn-gold:hover {
+  border-color: #ffffff;
+  background-color: #e4be44;
+  color: #0b0d12;
+}
+
+.pixel-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  border: 2px solid var(--px-border);
+  background-color: #0f131d;
+  padding: 0.25rem 0.55rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  line-height: 1.1;
+  border-radius: 0;
+}
+
+.pixel-art-svg {
+  shape-rendering: crispEdges;
+  image-rendering: pixelated;
+}
+
+.pixel-canvas-retro canvas {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}

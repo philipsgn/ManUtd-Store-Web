@@ -1,0 +1,28 @@
+[
+  {
+    "id": "munich-clock",
+    "date": "1958-02-06",
+    "titleVi": "Chiếc đồng hồ tưởng niệm Munich",
+    "titleEn": "The Munich Memorial Clock",
+    "descriptionVi": "Ghi dấu thời khắc 15:04 ngày 06/02/1958 — tưởng niệm thảm họa hàng không Munich khiến 23 người thiệt mạng trên chuyến bay trở về từ Belgrade.",
+    "descriptionEn": "Marking 15:04 on 6 February 1958 — honouring the 23 people who lost their lives following the air crash in Munich on the return journey from Belgrade.",
+    "sourceUrl": "https://www.manutd.com/en/history/munich-remembered",
+    "verify": true,
+    "glbPath": "/models/munich/munich_clock_plaque.glb",
+    "dimensionsMeters": [2.2, 2.5, 0.5],
+    "positionMeters": [0, 0, -4]
+  },
+  {
+    "id": "flowers-of-manchester",
+    "date": "1958-02-06",
+    "titleVi": "Bia tưởng niệm Busby Babes",
+    "titleEn": "Busby Babes Roll of Honour",
+    "descriptionVi": "Khu vực dành sự kính trọng tuyệt đối cho các cầu thủ, ban huấn luyện, nhà báo và phi hành đoàn đã ra đi trong thảm họa Munich 1958.",
+    "descriptionEn": "Respectful roll of honour remembering the players, club staff, journalists, and crew lost in the 1958 Munich Air Disaster.",
+    "sourceUrl": "https://www.manutd.com/en/history/munich-remembered",
+    "verify": true,
+    "glbPath": "/models/munich/munich_roll_plaque.glb",
+    "dimensionsMeters": [2.6, 2.0, 0.4],
+    "positionMeters": [-3.5, 0, -2.5]
+  }
+]
