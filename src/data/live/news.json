@@ -1,10 +1,37 @@
 {
-  "updatedAt": "2026-12-07T18:52:57.864Z",
+  "updatedAt": "2026-12-08T10:29:19.537Z",
   "source": "BBC Sport Manchester United RSS",
   "isFallback": false,
   "items": [
     {
       "id": "rss-1",
+      "title": "Sports Personality Team of the Year through the years",
+      "summary": "Look back at previous Team of the Year winners at the BBC Sports Personality of the Year ceremony, including the 1999 Manchester United team and the 2012 Team GB and Paralympics GB.",
+      "publishedAt": "Tue, 08 Dec 2026 10:04:08 GMT",
+      "source": "BBC Sport RSS",
+      "sourceUrl": "https://www.bbc.co.uk/sport/netball/videos/c9vg208yezp7o?at_medium=RSS&at_campaign=rss",
+      "verify": false
+    },
+    {
+      "id": "rss-2",
+      "title": "'I learned from Ronaldo and Nani' - now Nusa takes on Man Utd",
+      "summary": "Antonio Nusa is flying as RB Leipzig prepare to face Manchester United in the Champions League - the winger tells BBC Sport how he took his game to a new level.",
+      "publishedAt": "Tue, 08 Dec 2026 08:59:42 GMT",
+      "source": "BBC Sport RSS",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cqzjrgnevpy0o?at_medium=RSS&at_campaign=rss",
+      "verify": false
+    },
+    {
+      "id": "rss-3",
+      "title": "Pochettino's attacking tactics need time but early signs impressive",
+      "summary": "Manchester United's Premier League win against Coventry was their best performance under Mauricio Pochettino - so what did he do differently?",
+      "publishedAt": "Tue, 08 Dec 2026 06:50:32 GMT",
+      "source": "BBC Sport RSS",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cwj3k78d4pepo?at_medium=RSS&at_campaign=rss",
+      "verify": false
+    },
+    {
+      "id": "rss-4",
       "title": "'Tell the truth!' - Pochettino interrupts Cunha answer",
       "summary": "Manchester United head coach Mauricio Pochettino jokingly interrupts forward Matheus Cunha's press conference answer on his playing time.",
       "publishedAt": "Mon, 07 Dec 2026 17:01:33 GMT",
@@ -13,7 +40,7 @@
       "verify": false
     },
     {
-      "id": "rss-2",
+      "id": "rss-5",
       "title": "Pochettino criticises Premier League over Yoro injury",
       "summary": "Manchester United believe the Premier League's refusal to allow them more time to warm-up before the delayed clash with Coventry was to blame for the muscle injury suffered by Leny Yoro.",
       "publishedAt": "Mon, 07 Dec 2026 15:56:57 GMT",
@@ -22,7 +49,7 @@
       "verify": false
     },
     {
-      "id": "rss-3",
+      "id": "rss-6",
       "title": "'That's me. That is Mauricio'",
       "summary": "Manchester United manager Mauricio Pochettino explained his decision to confront protesters at the club's training ground before their Premier League game against Coventry City.",
       "publishedAt": "Mon, 07 Dec 2026 15:56:30 GMT",
@@ -31,7 +58,7 @@
       "verify": false
     },
     {
-      "id": "rss-4",
+      "id": "rss-7",
       "title": "Eric Cantona: 'Being at Man United, it's something very special'",
       "summary": "Eric Cantona speaks about his time at Manchester United.",
       "publishedAt": "Mon, 07 Dec 2026 14:18:52 GMT",
@@ -40,39 +67,12 @@
       "verify": false
     },
     {
-      "id": "rss-5",
+      "id": "rss-8",
       "title": "Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?",
       "summary": "Manchester United co-chair Avi Glazer speaks about the protests that caused Saturday's Premier League clash with Coventry to be delayed by 95 minutes.",
       "publishedAt": "Sun, 06 Dec 2026 11:59:19 GMT",
       "source": "BBC Sport RSS",
       "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cky86l6qynnno?at_medium=RSS&at_campaign=rss",
-      "verify": false
-    },
-    {
-      "id": "rss-6",
-      "title": "Cantona moved to tears by Sir Alex's words in new film",
-      "summary": "The mercurial Man Utd legend speaks ahead of the premiere of a documentary about him and his ex-boss.",
-      "publishedAt": "Sun, 06 Dec 2026 07:31:37 GMT",
-      "source": "BBC Sport RSS",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cm98xjx408l6o?at_medium=RSS&at_campaign=rss",
-      "verify": false
-    },
-    {
-      "id": "rss-7",
-      "title": "Chaos, confusion and a game that nearly didn't happen",
-      "summary": "Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against Coventry to be called off.",
-      "publishedAt": "Sat, 05 Dec 2026 22:58:35 GMT",
-      "source": "BBC Sport RSS",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss",
-      "verify": false
-    },
-    {
-      "id": "rss-8",
-      "title": "'There was hunger, there was grit', hails Man Utd fan",
-      "summary": "Man Utd fan Beth Tucker was delighted with her side's 3-1 win over Coventry City.",
-      "publishedAt": "Sat, 05 Dec 2026 21:45:51 GMT",
-      "source": "BBC Sport RSS",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/crz6qeepn540o?at_medium=RSS&at_campaign=rss",
       "verify": false
     }
   ]
