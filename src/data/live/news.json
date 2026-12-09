@@ -1,10 +1,19 @@
 {
-  "updatedAt": "2026-12-08T23:22:15.077Z",
+  "updatedAt": "2026-12-09T10:37:46.904Z",
   "source": "BBC Sport Manchester United RSS",
   "isFallback": false,
   "items": [
     {
       "id": "rss-1",
+      "title": "No protests, but no win - Man Utd take precautions after fan unrest",
+      "summary": "Manchester United players were told to make their own way to Old Trafford for their Champions League draw with RB Leipzig, and to arrive four hours before kick-off.",
+      "publishedAt": "Tue, 08 Dec 2026 23:51:39 GMT",
+      "source": "BBC Sport RSS",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss",
+      "verify": false
+    },
+    {
+      "id": "rss-2",
       "title": "Mourinho wants Bernardo Silva's Premier League medal",
       "summary": "Real Madrid manager Jose Mourinho joked that he would be asking Bernardo Silva for his Premier League medal from the 2017-18 season when Mourinho's Manchester United side finished second behind rivals Manchester City.",
       "publishedAt": "Tue, 08 Dec 2026 21:24:46 GMT",
@@ -13,7 +22,7 @@
       "verify": false
     },
     {
-      "id": "rss-2",
+      "id": "rss-3",
       "title": "Why do Man Utd fans wear green and gold scarves?",
       "summary": "Manchester United supporters adopted green and gold scarves back in 2010 as part of their protests against the Glazer family.",
       "publishedAt": "Tue, 08 Dec 2026 19:54:36 GMT",
@@ -22,7 +31,7 @@
       "verify": false
     },
     {
-      "id": "rss-3",
+      "id": "rss-4",
       "title": "Man Utd fan group rules out protest before Leipzig game",
       "summary": "Manchester United supporters' group RetroReds1878 said they will not demonstrate at the club's Carrington training ground on Tuesday evening but will continue to campaign against the club's ownership through peaceful protest.",
       "publishedAt": "Tue, 08 Dec 2026 16:59:05 GMT",
@@ -31,7 +40,7 @@
       "verify": false
     },
     {
-      "id": "rss-4",
+      "id": "rss-5",
       "title": "Why is Crystal Palace v Man United at 7pm on Sunday?",
       "summary": "Crystal Palace host Manchester United on Sunday in a meeting between the Premier League's current bottom two",
       "publishedAt": "Tue, 08 Dec 2026 16:52:06 GMT",
@@ -40,7 +49,7 @@
       "verify": false
     },
     {
-      "id": "rss-5",
+      "id": "rss-6",
       "title": "SEN school shuts over Man Utd fans protest rumours",
       "summary": "Changing Lives Independent SEN school is next to Manchester United's training ground at Carrington.",
       "publishedAt": "Tue, 08 Dec 2026 16:43:21 GMT",
@@ -49,7 +58,7 @@
       "verify": false
     },
     {
-      "id": "rss-6",
+      "id": "rss-7",
       "title": "Sports Personality Team of the Year through the years",
       "summary": "Look back at previous Team of the Year winners at the BBC Sports Personality of the Year ceremony, including the 1999 Manchester United team and the 2012 Team GB and Paralympics GB.",
       "publishedAt": "Tue, 08 Dec 2026 10:04:08 GMT",
@@ -58,21 +67,12 @@
       "verify": false
     },
     {
-      "id": "rss-7",
+      "id": "rss-8",
       "title": "'I learned from Ronaldo and Nani' - now Nusa takes on Man Utd",
       "summary": "Antonio Nusa is flying as RB Leipzig prepare to face Manchester United in the Champions League - the winger tells BBC Sport how he took his game to a new level.",
       "publishedAt": "Tue, 08 Dec 2026 08:59:42 GMT",
       "source": "BBC Sport RSS",
       "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cqzjrgnevpy0o?at_medium=RSS&at_campaign=rss",
-      "verify": false
-    },
-    {
-      "id": "rss-8",
-      "title": "Pochettino's attacking tactics need time but early signs impressive",
-      "summary": "Manchester United's Premier League win against Coventry was their best performance under Mauricio Pochettino - so what did he do differently?",
-      "publishedAt": "Tue, 08 Dec 2026 06:50:32 GMT",
-      "source": "BBC Sport RSS",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cwj3k78d4pepo?at_medium=RSS&at_campaign=rss",
       "verify": false
     }
   ]
