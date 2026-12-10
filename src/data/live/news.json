@@ -1,19 +1,37 @@
 {
-  "updatedAt": "2026-12-10T02:43:15.993Z",
+  "updatedAt": "2026-12-10T22:14:34.367Z",
   "source": "BBC Sport Manchester United RSS",
   "isFallback": false,
   "items": [
     {
       "id": "rss-1",
-      "title": "Man Utd hang on for stuttering draw against Leipzig",
-      "summary": "Manchester United are held to a 1-1 draw against RB Leipzig as the German side miss a number of chances to secure victory at Old Trafford in the league phase of the Champions League.",
-      "publishedAt": "Wed, 09 Dec 2026 21:59:33 GMT",
+      "title": "Galbraith on training with Ronaldo at Man Utd",
+      "summary": "Northern Ireland midfielder Ethan Galbraith talks about his experience of training with Manchester United's first team and legendary forward Cristiano Ronaldo during his time at the club.",
+      "publishedAt": "Thu, 10 Dec 2026 16:53:15 GMT",
       "source": "BBC Sport RSS",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/cx1l0975vpe6o?at_medium=RSS&at_campaign=rss",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/ckd71wyz0w8wo?at_medium=RSS&at_campaign=rss",
       "verify": false
     },
     {
       "id": "rss-2",
+      "title": "Galbraith 'wasn't ready' for Man United pressure",
+      "summary": "Northern Ireland midfielder Ethan Galbraith says he was \"really struggling\" with the weight of expectation after joining Manchester United as a teenager.",
+      "publishedAt": "Thu, 10 Dec 2026 14:08:50 GMT",
+      "source": "BBC Sport RSS",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cjwy523317qyo?at_medium=RSS&at_campaign=rss",
+      "verify": false
+    },
+    {
+      "id": "rss-3",
+      "title": "Man Utd unlikely to get Wilcox replacement before transfer window shuts",
+      "summary": "Manchester United do not expect to appoint Jason Wilcox's replacement as director of football until after the transfer window closes on 1 February.",
+      "publishedAt": "Thu, 10 Dec 2026 13:00:11 GMT",
+      "source": "BBC Sport RSS",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c6g7l42881vvo?at_medium=RSS&at_campaign=rss",
+      "verify": false
+    },
+    {
+      "id": "rss-4",
       "title": "Could we really see Man United playing in the Championship next season?",
       "summary": "Albrighton says Man United could 'sleepwalk' into relegation if they are not careful",
       "publishedAt": "Wed, 09 Dec 2026 15:17:48 GMT",
@@ -22,7 +40,7 @@
       "verify": false
     },
     {
-      "id": "rss-3",
+      "id": "rss-5",
       "title": "Eriksen retires months after second collapse on pitch",
       "summary": "Former Tottenham, Brentford and Manchester United midfielder Christian Eriksen retires from professional football at the age of 34.",
       "publishedAt": "Wed, 09 Dec 2026 12:31:18 GMT",
@@ -31,7 +49,7 @@
       "verify": false
     },
     {
-      "id": "rss-4",
+      "id": "rss-6",
       "title": "Yoro should have been sent off in defeat to Brentford - panel",
       "summary": "The KMI Panel says that Manchester United defender Leny Yoro should have conceded a penalty in the 4-0 defeat to Brentford - and received a second yellow card.",
       "publishedAt": "Wed, 09 Dec 2026 12:00:47 GMT",
@@ -40,7 +58,7 @@
       "verify": false
     },
     {
-      "id": "rss-5",
+      "id": "rss-7",
       "title": "'Nusa and Gruda walk into Manchester United's side'",
       "summary": "Man Utd fan Beth Tucker on her side's 1-1 draw to RB Leipzig in the Champions League.",
       "publishedAt": "Wed, 09 Dec 2026 11:03:16 GMT",
@@ -49,30 +67,12 @@
       "verify": false
     },
     {
-      "id": "rss-6",
+      "id": "rss-8",
       "title": "No protests, but no win - Man Utd take precautions after fan unrest",
       "summary": "Manchester United players were told to make their own way to Old Trafford for their Champions League draw with RB Leipzig, and to arrive four hours before kick-off.",
       "publishedAt": "Tue, 08 Dec 2026 23:51:39 GMT",
       "source": "BBC Sport RSS",
       "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss",
-      "verify": false
-    },
-    {
-      "id": "rss-7",
-      "title": "Mourinho wants Bernardo Silva's Premier League medal",
-      "summary": "Real Madrid manager Jose Mourinho joked that he would be asking Bernardo Silva for his Premier League medal from the 2017-18 season when Mourinho's Manchester United side finished second behind rivals Manchester City.",
-      "publishedAt": "Tue, 08 Dec 2026 21:24:46 GMT",
-      "source": "BBC Sport RSS",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/c9ly4p8546ylo?at_medium=RSS&at_campaign=rss",
-      "verify": false
-    },
-    {
-      "id": "rss-8",
-      "title": "Why do Man Utd fans wear green and gold scarves?",
-      "summary": "Manchester United supporters adopted green and gold scarves back in 2010 as part of their protests against the Glazer family.",
-      "publishedAt": "Tue, 08 Dec 2026 19:54:36 GMT",
-      "source": "BBC Sport RSS",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/c6g7lp0vr4d3o?at_medium=RSS&at_campaign=rss",
       "verify": false
     }
   ]
