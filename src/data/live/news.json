@@ -1,10 +1,55 @@
 {
-  "updatedAt": "2026-12-09T10:37:46.904Z",
+  "updatedAt": "2026-12-10T02:43:15.993Z",
   "source": "BBC Sport Manchester United RSS",
   "isFallback": false,
   "items": [
     {
       "id": "rss-1",
+      "title": "Man Utd hang on for stuttering draw against Leipzig",
+      "summary": "Manchester United are held to a 1-1 draw against RB Leipzig as the German side miss a number of chances to secure victory at Old Trafford in the league phase of the Champions League.",
+      "publishedAt": "Wed, 09 Dec 2026 21:59:33 GMT",
+      "source": "BBC Sport RSS",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/cx1l0975vpe6o?at_medium=RSS&at_campaign=rss",
+      "verify": false
+    },
+    {
+      "id": "rss-2",
+      "title": "Could we really see Man United playing in the Championship next season?",
+      "summary": "Albrighton says Man United could 'sleepwalk' into relegation if they are not careful",
+      "publishedAt": "Wed, 09 Dec 2026 15:17:48 GMT",
+      "source": "BBC Sport RSS",
+      "sourceUrl": "https://www.bbc.co.uk/sport/videos/ck879qnj12edo?at_medium=RSS&at_campaign=rss",
+      "verify": false
+    },
+    {
+      "id": "rss-3",
+      "title": "Eriksen retires months after second collapse on pitch",
+      "summary": "Former Tottenham, Brentford and Manchester United midfielder Christian Eriksen retires from professional football at the age of 34.",
+      "publishedAt": "Wed, 09 Dec 2026 12:31:18 GMT",
+      "source": "BBC Sport RSS",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/ck79244559y1o?at_medium=RSS&at_campaign=rss",
+      "verify": false
+    },
+    {
+      "id": "rss-4",
+      "title": "Yoro should have been sent off in defeat to Brentford - panel",
+      "summary": "The KMI Panel says that Manchester United defender Leny Yoro should have conceded a penalty in the 4-0 defeat to Brentford - and received a second yellow card.",
+      "publishedAt": "Wed, 09 Dec 2026 12:00:47 GMT",
+      "source": "BBC Sport RSS",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cm5y1xwj7wj2o?at_medium=RSS&at_campaign=rss",
+      "verify": false
+    },
+    {
+      "id": "rss-5",
+      "title": "'Nusa and Gruda walk into Manchester United's side'",
+      "summary": "Man Utd fan Beth Tucker on her side's 1-1 draw to RB Leipzig in the Champions League.",
+      "publishedAt": "Wed, 09 Dec 2026 11:03:16 GMT",
+      "source": "BBC Sport RSS",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/cqpv9pxg11m7o?at_medium=RSS&at_campaign=rss",
+      "verify": false
+    },
+    {
+      "id": "rss-6",
       "title": "No protests, but no win - Man Utd take precautions after fan unrest",
       "summary": "Manchester United players were told to make their own way to Old Trafford for their Champions League draw with RB Leipzig, and to arrive four hours before kick-off.",
       "publishedAt": "Tue, 08 Dec 2026 23:51:39 GMT",
@@ -13,7 +58,7 @@
       "verify": false
     },
     {
-      "id": "rss-2",
+      "id": "rss-7",
       "title": "Mourinho wants Bernardo Silva's Premier League medal",
       "summary": "Real Madrid manager Jose Mourinho joked that he would be asking Bernardo Silva for his Premier League medal from the 2017-18 season when Mourinho's Manchester United side finished second behind rivals Manchester City.",
       "publishedAt": "Tue, 08 Dec 2026 21:24:46 GMT",
@@ -22,57 +67,12 @@
       "verify": false
     },
     {
-      "id": "rss-3",
+      "id": "rss-8",
       "title": "Why do Man Utd fans wear green and gold scarves?",
       "summary": "Manchester United supporters adopted green and gold scarves back in 2010 as part of their protests against the Glazer family.",
       "publishedAt": "Tue, 08 Dec 2026 19:54:36 GMT",
       "source": "BBC Sport RSS",
       "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/c6g7lp0vr4d3o?at_medium=RSS&at_campaign=rss",
-      "verify": false
-    },
-    {
-      "id": "rss-4",
-      "title": "Man Utd fan group rules out protest before Leipzig game",
-      "summary": "Manchester United supporters' group RetroReds1878 said they will not demonstrate at the club's Carrington training ground on Tuesday evening but will continue to campaign against the club's ownership through peaceful protest.",
-      "publishedAt": "Tue, 08 Dec 2026 16:59:05 GMT",
-      "source": "BBC Sport RSS",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cjg46pz317nro?at_medium=RSS&at_campaign=rss",
-      "verify": false
-    },
-    {
-      "id": "rss-5",
-      "title": "Why is Crystal Palace v Man United at 7pm on Sunday?",
-      "summary": "Crystal Palace host Manchester United on Sunday in a meeting between the Premier League's current bottom two",
-      "publishedAt": "Tue, 08 Dec 2026 16:52:06 GMT",
-      "source": "BBC Sport RSS",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cr868d3qvw5xo?at_medium=RSS&at_campaign=rss",
-      "verify": false
-    },
-    {
-      "id": "rss-6",
-      "title": "SEN school shuts over Man Utd fans protest rumours",
-      "summary": "Changing Lives Independent SEN school is next to Manchester United's training ground at Carrington.",
-      "publishedAt": "Tue, 08 Dec 2026 16:43:21 GMT",
-      "source": "BBC Sport RSS",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/cqy7r2kp0311o?at_medium=RSS&at_campaign=rss",
-      "verify": false
-    },
-    {
-      "id": "rss-7",
-      "title": "Sports Personality Team of the Year through the years",
-      "summary": "Look back at previous Team of the Year winners at the BBC Sports Personality of the Year ceremony, including the 1999 Manchester United team and the 2012 Team GB and Paralympics GB.",
-      "publishedAt": "Tue, 08 Dec 2026 10:04:08 GMT",
-      "source": "BBC Sport RSS",
-      "sourceUrl": "https://www.bbc.co.uk/sport/netball/videos/c9vg208yezp7o?at_medium=RSS&at_campaign=rss",
-      "verify": false
-    },
-    {
-      "id": "rss-8",
-      "title": "'I learned from Ronaldo and Nani' - now Nusa takes on Man Utd",
-      "summary": "Antonio Nusa is flying as RB Leipzig prepare to face Manchester United in the Champions League - the winger tells BBC Sport how he took his game to a new level.",
-      "publishedAt": "Tue, 08 Dec 2026 08:59:42 GMT",
-      "source": "BBC Sport RSS",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cqzjrgnevpy0o?at_medium=RSS&at_campaign=rss",
       "verify": false
     }
   ]
