@@ -1,10 +1,28 @@
 {
-  "updatedAt": "2026-12-10T22:14:34.367Z",
+  "updatedAt": "2026-12-11T14:27:16.340Z",
   "source": "BBC Sport Manchester United RSS",
   "isFallback": false,
   "items": [
     {
       "id": "rss-1",
+      "title": "Premier League sides are falling short in the Champions League",
+      "summary": "Premier League sides were winless in the Champions League for the first time since 2014",
+      "publishedAt": "Fri, 11 Dec 2026 12:02:09 GMT",
+      "source": "BBC Sport RSS",
+      "sourceUrl": "https://www.bbc.co.uk/sport/videos/ck8dv2z1ng4qo?at_medium=RSS&at_campaign=rss",
+      "verify": false
+    },
+    {
+      "id": "rss-2",
+      "title": "Why is Crystal Palace v Man Utd at 7pm on Sunday?",
+      "summary": "BBC Sport explains why the unusual late kick-off time is being used for Crystal Palace's Premier League game against Manchester United game on Sunday.",
+      "publishedAt": "Fri, 11 Dec 2026 09:30:06 GMT",
+      "source": "BBC Sport RSS",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/ck3rgy02reedo?at_medium=RSS&at_campaign=rss",
+      "verify": false
+    },
+    {
+      "id": "rss-3",
       "title": "Galbraith on training with Ronaldo at Man Utd",
       "summary": "Northern Ireland midfielder Ethan Galbraith talks about his experience of training with Manchester United's first team and legendary forward Cristiano Ronaldo during his time at the club.",
       "publishedAt": "Thu, 10 Dec 2026 16:53:15 GMT",
@@ -13,7 +31,7 @@
       "verify": false
     },
     {
-      "id": "rss-2",
+      "id": "rss-4",
       "title": "Galbraith 'wasn't ready' for Man United pressure",
       "summary": "Northern Ireland midfielder Ethan Galbraith says he was \"really struggling\" with the weight of expectation after joining Manchester United as a teenager.",
       "publishedAt": "Thu, 10 Dec 2026 14:08:50 GMT",
@@ -22,7 +40,7 @@
       "verify": false
     },
     {
-      "id": "rss-3",
+      "id": "rss-5",
       "title": "Man Utd unlikely to get Wilcox replacement before transfer window shuts",
       "summary": "Manchester United do not expect to appoint Jason Wilcox's replacement as director of football until after the transfer window closes on 1 February.",
       "publishedAt": "Thu, 10 Dec 2026 13:00:11 GMT",
@@ -31,7 +49,7 @@
       "verify": false
     },
     {
-      "id": "rss-4",
+      "id": "rss-6",
       "title": "Could we really see Man United playing in the Championship next season?",
       "summary": "Albrighton says Man United could 'sleepwalk' into relegation if they are not careful",
       "publishedAt": "Wed, 09 Dec 2026 15:17:48 GMT",
@@ -40,7 +58,7 @@
       "verify": false
     },
     {
-      "id": "rss-5",
+      "id": "rss-7",
       "title": "Eriksen retires months after second collapse on pitch",
       "summary": "Former Tottenham, Brentford and Manchester United midfielder Christian Eriksen retires from professional football at the age of 34.",
       "publishedAt": "Wed, 09 Dec 2026 12:31:18 GMT",
@@ -49,30 +67,12 @@
       "verify": false
     },
     {
-      "id": "rss-6",
+      "id": "rss-8",
       "title": "Yoro should have been sent off in defeat to Brentford - panel",
       "summary": "The KMI Panel says that Manchester United defender Leny Yoro should have conceded a penalty in the 4-0 defeat to Brentford - and received a second yellow card.",
       "publishedAt": "Wed, 09 Dec 2026 12:00:47 GMT",
       "source": "BBC Sport RSS",
       "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cm5y1xwj7wj2o?at_medium=RSS&at_campaign=rss",
-      "verify": false
-    },
-    {
-      "id": "rss-7",
-      "title": "'Nusa and Gruda walk into Manchester United's side'",
-      "summary": "Man Utd fan Beth Tucker on her side's 1-1 draw to RB Leipzig in the Champions League.",
-      "publishedAt": "Wed, 09 Dec 2026 11:03:16 GMT",
-      "source": "BBC Sport RSS",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/cqpv9pxg11m7o?at_medium=RSS&at_campaign=rss",
-      "verify": false
-    },
-    {
-      "id": "rss-8",
-      "title": "No protests, but no win - Man Utd take precautions after fan unrest",
-      "summary": "Manchester United players were told to make their own way to Old Trafford for their Champions League draw with RB Leipzig, and to arrive four hours before kick-off.",
-      "publishedAt": "Tue, 08 Dec 2026 23:51:39 GMT",
-      "source": "BBC Sport RSS",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss",
       "verify": false
     }
   ]
