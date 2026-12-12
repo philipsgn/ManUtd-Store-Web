@@ -1,10 +1,46 @@
 {
-  "updatedAt": "2026-12-11T14:27:16.340Z",
+  "updatedAt": "2026-12-12T09:17:49.932Z",
   "source": "BBC Sport Manchester United RSS",
   "isFallback": false,
   "items": [
     {
       "id": "rss-1",
+      "title": "Man Utd in 'a race to believe' - Pochettino",
+      "summary": "Manchester United head coach Mauricio Pochettino says he needs results to make his players believe in his methods.",
+      "publishedAt": "Fri, 11 Dec 2026 16:19:28 GMT",
+      "source": "BBC Sport RSS",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cmly797zdpy9o?at_medium=RSS&at_campaign=rss",
+      "verify": false
+    },
+    {
+      "id": "rss-2",
+      "title": "Pochettino battles with troublesome chair",
+      "summary": "Manchester United head coach Mauricio Pochettino had to deal with a troublesome chair at the start of Friday's press conference.",
+      "publishedAt": "Fri, 11 Dec 2026 16:05:26 GMT",
+      "source": "BBC Sport RSS",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/c6z9dl9vk548o?at_medium=RSS&at_campaign=rss",
+      "verify": false
+    },
+    {
+      "id": "rss-3",
+      "title": "Coventry to file report over Man Utd delay",
+      "summary": "Coventry intend to submit a report to the Premier League over the delayed kick-off in last Saturday's match against Manchester United.",
+      "publishedAt": "Fri, 11 Dec 2026 15:59:58 GMT",
+      "source": "BBC Sport RSS",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cmn80q0dw93lo?at_medium=RSS&at_campaign=rss",
+      "verify": false
+    },
+    {
+      "id": "rss-4",
+      "title": "Man Utd 'need to face reality and be brave'",
+      "summary": "Manchester United head coach Mauricio Pochettino says his players need to 'face the current reality and be brave' with the club sitting in the relegation zone ahead of their must-win game against Crystal Palace on Sunday.",
+      "publishedAt": "Fri, 11 Dec 2026 15:27:23 GMT",
+      "source": "BBC Sport RSS",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/cwdr14rjvlvko?at_medium=RSS&at_campaign=rss",
+      "verify": false
+    },
+    {
+      "id": "rss-5",
       "title": "Premier League sides are falling short in the Champions League",
       "summary": "Premier League sides were winless in the Champions League for the first time since 2014",
       "publishedAt": "Fri, 11 Dec 2026 12:02:09 GMT",
@@ -13,7 +49,7 @@
       "verify": false
     },
     {
-      "id": "rss-2",
+      "id": "rss-6",
       "title": "Why is Crystal Palace v Man Utd at 7pm on Sunday?",
       "summary": "BBC Sport explains why the unusual late kick-off time is being used for Crystal Palace's Premier League game against Manchester United game on Sunday.",
       "publishedAt": "Fri, 11 Dec 2026 09:30:06 GMT",
@@ -22,7 +58,7 @@
       "verify": false
     },
     {
-      "id": "rss-3",
+      "id": "rss-7",
       "title": "Galbraith on training with Ronaldo at Man Utd",
       "summary": "Northern Ireland midfielder Ethan Galbraith talks about his experience of training with Manchester United's first team and legendary forward Cristiano Ronaldo during his time at the club.",
       "publishedAt": "Thu, 10 Dec 2026 16:53:15 GMT",
@@ -31,48 +67,12 @@
       "verify": false
     },
     {
-      "id": "rss-4",
+      "id": "rss-8",
       "title": "Galbraith 'wasn't ready' for Man United pressure",
       "summary": "Northern Ireland midfielder Ethan Galbraith says he was \"really struggling\" with the weight of expectation after joining Manchester United as a teenager.",
       "publishedAt": "Thu, 10 Dec 2026 14:08:50 GMT",
       "source": "BBC Sport RSS",
       "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cjwy523317qyo?at_medium=RSS&at_campaign=rss",
-      "verify": false
-    },
-    {
-      "id": "rss-5",
-      "title": "Man Utd unlikely to get Wilcox replacement before transfer window shuts",
-      "summary": "Manchester United do not expect to appoint Jason Wilcox's replacement as director of football until after the transfer window closes on 1 February.",
-      "publishedAt": "Thu, 10 Dec 2026 13:00:11 GMT",
-      "source": "BBC Sport RSS",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c6g7l42881vvo?at_medium=RSS&at_campaign=rss",
-      "verify": false
-    },
-    {
-      "id": "rss-6",
-      "title": "Could we really see Man United playing in the Championship next season?",
-      "summary": "Albrighton says Man United could 'sleepwalk' into relegation if they are not careful",
-      "publishedAt": "Wed, 09 Dec 2026 15:17:48 GMT",
-      "source": "BBC Sport RSS",
-      "sourceUrl": "https://www.bbc.co.uk/sport/videos/ck879qnj12edo?at_medium=RSS&at_campaign=rss",
-      "verify": false
-    },
-    {
-      "id": "rss-7",
-      "title": "Eriksen retires months after second collapse on pitch",
-      "summary": "Former Tottenham, Brentford and Manchester United midfielder Christian Eriksen retires from professional football at the age of 34.",
-      "publishedAt": "Wed, 09 Dec 2026 12:31:18 GMT",
-      "source": "BBC Sport RSS",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/ck79244559y1o?at_medium=RSS&at_campaign=rss",
-      "verify": false
-    },
-    {
-      "id": "rss-8",
-      "title": "Yoro should have been sent off in defeat to Brentford - panel",
-      "summary": "The KMI Panel says that Manchester United defender Leny Yoro should have conceded a penalty in the 4-0 defeat to Brentford - and received a second yellow card.",
-      "publishedAt": "Wed, 09 Dec 2026 12:00:47 GMT",
-      "source": "BBC Sport RSS",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cm5y1xwj7wj2o?at_medium=RSS&at_campaign=rss",
       "verify": false
     }
   ]
