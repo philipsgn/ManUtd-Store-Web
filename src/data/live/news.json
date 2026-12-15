@@ -1,11 +1,38 @@
 {
-  "updatedAt": "2026-12-14T13:21:56.324Z",
+  "updatedAt": "2026-12-15T13:47:02.602Z",
   "source": "BBC Sport Manchester United RSS",
   "isFallback": false,
   "items": [
     {
       "id": "rss-1",
-      "title": "Can Man Utd find an answer to their defensive mess?",
+      "title": "'Liability' Fernandes among those who should not be at Man Utd - Rooney",
+      "summary": "Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club.",
+      "publishedAt": "Tue, 15 Dec 2026 12:55:52 GMT",
+      "source": "BBC Sport RSS",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cmn90r30nj5wo?at_medium=RSS&at_campaign=rss",
+      "verify": false
+    },
+    {
+      "id": "rss-2",
+      "title": "Charity renews calls for temporary concussion subs",
+      "summary": "Head injury charity Headway reiterates its call for football to introduce temporary concussion substitutes.",
+      "publishedAt": "Mon, 14 Dec 2026 18:33:28 GMT",
+      "source": "BBC Sport RSS",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cvze7z958wpjo?at_medium=RSS&at_campaign=rss",
+      "verify": false
+    },
+    {
+      "id": "rss-3",
+      "title": "How much would it cost Man Utd if they were relegated?",
+      "summary": "Manchester United are at risk of being relegated from the Premier League, so how much would it actually cost them?",
+      "publishedAt": "Mon, 14 Dec 2026 16:49:25 GMT",
+      "source": "BBC Sport RSS",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/cqy7rz3dxjkgo?at_medium=RSS&at_campaign=rss",
+      "verify": false
+    },
+    {
+      "id": "rss-4",
+      "title": "How Man Utd defence has got worse - and a dilemma for January",
       "summary": "Manchester United can't stop conceding goals and it risks costing them their place in the Premier League.",
       "publishedAt": "Mon, 14 Dec 2026 13:07:01 GMT",
       "source": "BBC Sport RSS",
@@ -13,7 +40,7 @@
       "verify": false
     },
     {
-      "id": "rss-2",
+      "id": "rss-5",
       "title": "'We'll be down there all season' - Man Utd fan on relegation",
       "summary": "Manchester United fan Joe Smith is bracing himself for a relegation battle that could go \"down to the final day\".",
       "publishedAt": "Mon, 14 Dec 2026 12:58:06 GMT",
@@ -22,7 +49,7 @@
       "verify": false
     },
     {
-      "id": "rss-3",
+      "id": "rss-6",
       "title": "Could Gibbs-White replace Fernandes?",
       "summary": "Is Morgan Gibbs-White the perfect Bruno Fernandes replacement for Manchester United?",
       "publishedAt": "Mon, 14 Dec 2026 10:14:30 GMT",
@@ -31,7 +58,7 @@
       "verify": false
     },
     {
-      "id": "rss-4",
+      "id": "rss-7",
       "title": "Defensive shambles and missed chances - Man Utd survival in serious doubt",
       "summary": "Manchester United are facing up to the real prospect of being bottom of the Premier League on Christmas Day.",
       "publishedAt": "Sun, 13 Dec 2026 23:23:53 GMT",
@@ -40,39 +67,12 @@
       "verify": false
     },
     {
-      "id": "rss-5",
+      "id": "rss-8",
       "title": "‘The lowest point in a season of lows’ - Man Utd fan",
       "summary": "Man Utd fan Jay Motty says the club are 'in relegation form'.",
       "publishedAt": "Sun, 13 Dec 2026 23:14:44 GMT",
       "source": "BBC Sport RSS",
       "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/cmn4k5q717g9o?at_medium=RSS&at_campaign=rss",
-      "verify": false
-    },
-    {
-      "id": "rss-6",
-      "title": "Who 'blended into the bleakness'? Player ratings for Crystal Palace v Man Utd",
-      "summary": "Crystal Palace beat Man Utd in the battle of the Premier League's bottom two - player ratings",
-      "publishedAt": "Sun, 13 Dec 2026 21:01:31 GMT",
-      "source": "BBC Sport RSS",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c64gnvw975nyo?at_medium=RSS&at_campaign=rss",
-      "verify": false
-    },
-    {
-      "id": "rss-7",
-      "title": "How fans versus owners battle gives Pochettino opportunity at Man Utd",
-      "summary": "Tony Pulis explains why Mauricio Pochettino's situation at Manchester United shows managers are not just tacticians and psychologists - they have to be politicians and peacemakers too.",
-      "publishedAt": "Sun, 13 Dec 2026 07:39:01 GMT",
-      "source": "BBC Sport RSS",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/crgqxpdp77pgo?at_medium=RSS&at_campaign=rss",
-      "verify": false
-    },
-    {
-      "id": "rss-8",
-      "title": "Man Utd in 'a race to believe' - Pochettino",
-      "summary": "Manchester United head coach Mauricio Pochettino says he needs results to make his players believe in his methods.",
-      "publishedAt": "Fri, 11 Dec 2026 16:19:28 GMT",
-      "source": "BBC Sport RSS",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cmly797zdpy9o?at_medium=RSS&at_campaign=rss",
       "verify": false
     }
   ]
