@@ -1,10 +1,37 @@
 {
-  "updatedAt": "2026-12-15T13:47:02.602Z",
+  "updatedAt": "2026-12-16T08:25:40.645Z",
   "source": "BBC Sport Manchester United RSS",
   "isFallback": false,
   "items": [
     {
       "id": "rss-1",
+      "title": "How Man Utd youngsters can help first-team situation",
+      "summary": "Manchester United U21s boss Adam Lawrence wants the club's youngsters to prove they are ready for a first-team chance.",
+      "publishedAt": "Wed, 16 Dec 2026 07:52:48 GMT",
+      "source": "BBC Sport RSS",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cmg467vwdkp9o?at_medium=RSS&at_campaign=rss",
+      "verify": false
+    },
+    {
+      "id": "rss-2",
+      "title": "From Man Utd exit to a 'good moment' - what Amorim did next",
+      "summary": "Almost a year after being sacked by Manchester United, BBC Sport looks at the challenge Ruben Amorim faces reviving the fortunes of AC Milan.",
+      "publishedAt": "Wed, 16 Dec 2026 07:28:27 GMT",
+      "source": "BBC Sport RSS",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo?at_medium=RSS&at_campaign=rss",
+      "verify": false
+    },
+    {
+      "id": "rss-3",
+      "title": "Pochettino needs time but does Man Utd have any to spare?",
+      "summary": "Pochettino doesn't have time to turn Manchester United around",
+      "publishedAt": "Tue, 15 Dec 2026 16:45:45 GMT",
+      "source": "BBC Sport RSS",
+      "sourceUrl": "https://www.bbc.co.uk/sport/videos/cj20qvn3d147o?at_medium=RSS&at_campaign=rss",
+      "verify": false
+    },
+    {
+      "id": "rss-4",
       "title": "'Liability' Fernandes among those who should not be at Man Utd - Rooney",
       "summary": "Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club.",
       "publishedAt": "Tue, 15 Dec 2026 12:55:52 GMT",
@@ -13,7 +40,7 @@
       "verify": false
     },
     {
-      "id": "rss-2",
+      "id": "rss-5",
       "title": "Charity renews calls for temporary concussion subs",
       "summary": "Head injury charity Headway reiterates its call for football to introduce temporary concussion substitutes.",
       "publishedAt": "Mon, 14 Dec 2026 18:33:28 GMT",
@@ -22,7 +49,7 @@
       "verify": false
     },
     {
-      "id": "rss-3",
+      "id": "rss-6",
       "title": "How much would it cost Man Utd if they were relegated?",
       "summary": "Manchester United are at risk of being relegated from the Premier League, so how much would it actually cost them?",
       "publishedAt": "Mon, 14 Dec 2026 16:49:25 GMT",
@@ -31,7 +58,7 @@
       "verify": false
     },
     {
-      "id": "rss-4",
+      "id": "rss-7",
       "title": "How Man Utd defence has got worse - and a dilemma for January",
       "summary": "Manchester United can't stop conceding goals and it risks costing them their place in the Premier League.",
       "publishedAt": "Mon, 14 Dec 2026 13:07:01 GMT",
@@ -40,39 +67,12 @@
       "verify": false
     },
     {
-      "id": "rss-5",
+      "id": "rss-8",
       "title": "'We'll be down there all season' - Man Utd fan on relegation",
       "summary": "Manchester United fan Joe Smith is bracing himself for a relegation battle that could go \"down to the final day\".",
       "publishedAt": "Mon, 14 Dec 2026 12:58:06 GMT",
       "source": "BBC Sport RSS",
       "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/c8r4gv5490x0o?at_medium=RSS&at_campaign=rss",
-      "verify": false
-    },
-    {
-      "id": "rss-6",
-      "title": "Could Gibbs-White replace Fernandes?",
-      "summary": "Is Morgan Gibbs-White the perfect Bruno Fernandes replacement for Manchester United?",
-      "publishedAt": "Mon, 14 Dec 2026 10:14:30 GMT",
-      "source": "BBC Sport RSS",
-      "sourceUrl": "https://www.bbc.co.uk/sport/videos/cq62pkwwppp0o?at_medium=RSS&at_campaign=rss",
-      "verify": false
-    },
-    {
-      "id": "rss-7",
-      "title": "Defensive shambles and missed chances - Man Utd survival in serious doubt",
-      "summary": "Manchester United are facing up to the real prospect of being bottom of the Premier League on Christmas Day.",
-      "publishedAt": "Sun, 13 Dec 2026 23:23:53 GMT",
-      "source": "BBC Sport RSS",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo?at_medium=RSS&at_campaign=rss",
-      "verify": false
-    },
-    {
-      "id": "rss-8",
-      "title": "‘The lowest point in a season of lows’ - Man Utd fan",
-      "summary": "Man Utd fan Jay Motty says the club are 'in relegation form'.",
-      "publishedAt": "Sun, 13 Dec 2026 23:14:44 GMT",
-      "source": "BBC Sport RSS",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/cmn4k5q717g9o?at_medium=RSS&at_campaign=rss",
       "verify": false
     }
   ]
