@@ -1,10 +1,19 @@
 {
-  "updatedAt": "2026-12-17T05:18:38.488Z",
+  "updatedAt": "2026-12-17T12:41:54.089Z",
   "source": "BBC Sport Manchester United RSS",
   "isFallback": false,
   "items": [
     {
       "id": "rss-1",
+      "title": "Fletcher has 'lot of potential' despite lack of United minutes",
+      "summary": "Tyler Fletcher has potential but must keep pushing to impress new manager Mauricio Pochettino after a frustrating few months since travelling with Scotland to the World Cup, Manchester United Under-21 coach Adam Lawrence has stated.",
+      "publishedAt": "Thu, 17 Dec 2026 12:03:43 GMT",
+      "source": "BBC Sport RSS",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cqevrr0mgnj7o?at_medium=RSS&at_campaign=rss",
+      "verify": false
+    },
+    {
+      "id": "rss-2",
       "title": "Arsenal won title despite most injuries in Europe",
       "summary": "Arsenal won the Premier League title last season despite having more injuries than any other team in Europe's top-five leagues.",
       "publishedAt": "Wed, 16 Dec 2026 15:00:09 GMT",
@@ -13,7 +22,7 @@
       "verify": false
     },
     {
-      "id": "rss-2",
+      "id": "rss-3",
       "title": "When is the EFL Cup semi-final draw?",
       "summary": "The semi-final draw for this season's EFL Cup will take place later this week",
       "publishedAt": "Wed, 16 Dec 2026 14:02:39 GMT",
@@ -22,7 +31,7 @@
       "verify": false
     },
     {
-      "id": "rss-3",
+      "id": "rss-4",
       "title": "How Man Utd youngsters can help first-team situation",
       "summary": "Manchester United U21s boss Adam Lawrence wants the club's youngsters to prove they are ready for a first-team chance.",
       "publishedAt": "Wed, 16 Dec 2026 07:52:48 GMT",
@@ -31,7 +40,7 @@
       "verify": false
     },
     {
-      "id": "rss-4",
+      "id": "rss-5",
       "title": "From Man Utd exit to a 'good moment' - what Amorim did next",
       "summary": "Almost a year after being sacked by Manchester United, BBC Sport looks at the challenge Ruben Amorim faces reviving the fortunes of AC Milan.",
       "publishedAt": "Wed, 16 Dec 2026 07:28:27 GMT",
@@ -40,7 +49,7 @@
       "verify": false
     },
     {
-      "id": "rss-5",
+      "id": "rss-6",
       "title": "Pochettino needs time but does Man Utd have any to spare?",
       "summary": "Pochettino doesn't have time to turn Manchester United around",
       "publishedAt": "Tue, 15 Dec 2026 16:45:45 GMT",
@@ -49,7 +58,7 @@
       "verify": false
     },
     {
-      "id": "rss-6",
+      "id": "rss-7",
       "title": "'Liability' Fernandes among those who should not be at Man Utd - Rooney",
       "summary": "Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club.",
       "publishedAt": "Tue, 15 Dec 2026 12:55:52 GMT",
@@ -58,21 +67,12 @@
       "verify": false
     },
     {
-      "id": "rss-7",
+      "id": "rss-8",
       "title": "Charity renews calls for temporary concussion subs",
       "summary": "Head injury charity Headway reiterates its call for football to introduce temporary concussion substitutes.",
       "publishedAt": "Mon, 14 Dec 2026 18:33:28 GMT",
       "source": "BBC Sport RSS",
       "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cvze7z958wpjo?at_medium=RSS&at_campaign=rss",
-      "verify": false
-    },
-    {
-      "id": "rss-8",
-      "title": "How much would it cost Man Utd if they were relegated?",
-      "summary": "Manchester United are at risk of being relegated from the Premier League, so how much would it actually cost them?",
-      "publishedAt": "Mon, 14 Dec 2026 16:49:25 GMT",
-      "source": "BBC Sport RSS",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/cqy7rz3dxjkgo?at_medium=RSS&at_campaign=rss",
       "verify": false
     }
   ]
