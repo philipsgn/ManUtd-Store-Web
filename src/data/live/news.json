@@ -1,10 +1,19 @@
 {
-  "updatedAt": "2026-12-18T12:19:05.464Z",
+  "updatedAt": "2026-12-18T21:44:35.218Z",
   "source": "BBC Sport Manchester United RSS",
   "isFallback": false,
   "items": [
     {
       "id": "rss-1",
+      "title": "Do Manchester United need to spend big to stay up?",
+      "summary": "Manchester United head coach Mauricio Pochettino was asked about potential transfer market action for the club in January and whether they need to spend big in order to survive relegation.",
+      "publishedAt": "Fri, 18 Dec 2026 12:45:04 GMT",
+      "source": "BBC Sport RSS",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/videos/cw07447mv01no?at_medium=RSS&at_campaign=rss",
+      "verify": false
+    },
+    {
+      "id": "rss-2",
       "title": "Man Utd boss Pochettino happy with Rashford talks",
       "summary": "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.",
       "publishedAt": "Fri, 18 Dec 2026 11:52:33 GMT",
@@ -13,7 +22,7 @@
       "verify": false
     },
     {
-      "id": "rss-2",
+      "id": "rss-3",
       "title": "'You might think I'm crazy' - Arsenal v Man Utd predictions",
       "summary": "Arsenal fan MK and Man Utd fan Beth Tucker give their thoughts ahead of their clubs' Premier League showdown on Sunday at the Emirates",
       "publishedAt": "Fri, 18 Dec 2026 10:58:14 GMT",
@@ -22,7 +31,7 @@
       "verify": false
     },
     {
-      "id": "rss-3",
+      "id": "rss-4",
       "title": "Man Utd fan tackles relegation dilemma",
       "summary": "Man Utd fan Jay Motty fears the Glazers could still end up staying even if the club are relegated.",
       "publishedAt": "Fri, 18 Dec 2026 08:26:43 GMT",
@@ -31,7 +40,7 @@
       "verify": false
     },
     {
-      "id": "rss-4",
+      "id": "rss-5",
       "title": "'Bring on relegation' - why some Man Utd fans want the drop",
       "summary": "Some Manchester United fans want the club to get relegated because they believe it will lead to a change of ownership - but is that certain to happen?",
       "publishedAt": "Fri, 18 Dec 2026 08:13:49 GMT",
@@ -40,7 +49,7 @@
       "verify": false
     },
     {
-      "id": "rss-5",
+      "id": "rss-6",
       "title": "Fletcher has 'lot of potential' despite lack of Man Utd minutes",
       "summary": "Tyler Fletcher has potential but must keep pushing to impress new manager Mauricio Pochettino after a frustrating few months since travelling with Scotland to the World Cup, Manchester United Under-21 coach Adam Lawrence has stated.",
       "publishedAt": "Thu, 17 Dec 2026 12:03:43 GMT",
@@ -49,7 +58,7 @@
       "verify": false
     },
     {
-      "id": "rss-6",
+      "id": "rss-7",
       "title": "Arsenal won title despite most injuries in Europe",
       "summary": "Arsenal won the Premier League title last season despite having more injuries than any other team in Europe's top-five leagues.",
       "publishedAt": "Wed, 16 Dec 2026 15:00:09 GMT",
@@ -58,21 +67,12 @@
       "verify": false
     },
     {
-      "id": "rss-7",
+      "id": "rss-8",
       "title": "How Man Utd youngsters can help first-team situation",
       "summary": "Manchester United U21s boss Adam Lawrence wants the club's youngsters to prove they are ready for a first-team chance.",
       "publishedAt": "Wed, 16 Dec 2026 07:52:48 GMT",
       "source": "BBC Sport RSS",
       "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cmg467vwdkp9o?at_medium=RSS&at_campaign=rss",
-      "verify": false
-    },
-    {
-      "id": "rss-8",
-      "title": "From Man Utd exit to a 'good moment' - what Amorim did next",
-      "summary": "Almost a year after being sacked by Manchester United, BBC Sport looks at the challenge Ruben Amorim faces reviving the fortunes of AC Milan.",
-      "publishedAt": "Wed, 16 Dec 2026 07:28:27 GMT",
-      "source": "BBC Sport RSS",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo?at_medium=RSS&at_campaign=rss",
       "verify": false
     }
   ]
